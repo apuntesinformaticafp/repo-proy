@@ -15,6 +15,28 @@ do repositorio, de ata 6 puntos, da valoración final.
 As rutas das evidencias (`docs/`, `proyecto/README.md`, `proyecto/src/`,
 `proyecto/tests/` e `proyecto/datos/`) son relativas á raíz do repositorio.
 
+## 0. Resumo nunha páxina
+
+Consulta rápida. Manda o articulado das seccións 1 a 5; se hai dúbida,
+aplícase o texto detallado.
+
+| Indicador | Que se valora                                                                 | Puntos |
+| --------- | ----------------------------------------------------------------------------- | -----: |
+| R1        | Necesidade, contexto, alternativas e alcance viable                           |      1 |
+| R2        | Deseño técnico e datos: compoñentes, seguridade, usabilidade e accesibilidade |      1 |
+| R3        | Recursos, custos, obrigas legais e condicionantes                             |      1 |
+| R4        | Planificación, execución, permisos e riscos                                   |      1 |
+| R5        | Seguimento, decisións, incidencias e cambios                                  |      1 |
+| R6        | Validación documentada e reproducibilidade da versión                         |      1 |
+| P1        | Síntese escrita de dúas páxinas                                               |    0,5 |
+| P2        | Exposición e respostas                                                        |    1,5 |
+| D1        | Preparación da versión e demostración do MVP                                  |      2 |
+
+Cada indicador puntúase nun nivel —Insuficiente 0,25; Básico 0,5;
+Adecuado 0,75; Avanzado 1— multiplicado polo seu máximo. Sen evidencia
+avaliable, cero. Puntúan tres membros do tribunal e faise a media. Apróbase
+con 5 ou máis no total, sen mínimos por bloque.
+
 ## 1. Estrutura e escala
 
 | Bloque       | Indicadores                                       | Máximo |
@@ -145,6 +167,10 @@ construción binaria bit a bit. Sen MVP, valóranse os procedementos e
 documentos existentes, sen atribuír resultados de execución inexistentes.
 Non se esixe unha persoa cliente real.
 
+O despregue, local ou remoto, e a integración continua son evidencias
+admisibles de R6. Non se esixen, non substitúen a reproducibilidade
+documentada e non suman por si mesmos.
+
 ## 3. Presentación — 2 puntos
 
 ### P1. Síntese escrita — 0,5 puntos
@@ -220,6 +246,28 @@ e dentro dos prazos da convocatoria; non se garante unha segunda demo.
 
 ## 5. Aplicación común e revisión automatizada
 
+### Que ten que existir para poder avaliar
+
+Non engade requisitos nin funciona como mínimo de aprobado: reúne nun
+sitio as evidencias que xa piden R1–R6, P1, P2 e D1, para que se poidan
+comprobar antes de entregar.
+
+- Unha versión identificable do repositorio (etiqueta ou commit),
+  accesible para a corrección.
+- Os documentos de `docs/01` a `docs/08` e `proyecto/README.md` da versión
+  entregada.
+- Unha aplicación que se poida preparar e arrancar, aínda que sexa en
+  local.
+- A síntese de dúas páxinas e a copia impresa, cando a convocatoria a
+  esixa.
+- Presenza na franxa asignada para a exposición e a demo.
+
+Se falta algún elemento, aplícase o xa establecido: cero no indicador sen
+evidencia e valoración dos demais coa evidencia existente. A ausencia non
+xera descontos fóra da escala.
+
+Regras xerais:
+
 - Sen evidencia avaliable, cero no indicador correspondente. Evidencia
   incompleta non equivale automaticamente a ausencia.
 - Asígnase o nivel máis alto cuxos elementos esenciais estean acreditados,
@@ -280,3 +328,13 @@ e nos prazos da convocatoria comunicados pola aula virtual.
 
 Os rexistros cubertos consérvanse en formato dixital nun espazo privado.
 As follas en papel, se se usan, son apoio temporal.
+
+## 8. Historial de cambios
+
+| Data       | Cambio                                                                                                                                                          |
+| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026-12-10 | Engádese o resumo dunha páxina e a listaxe única de evidencias para avaliar; aclárase que o despregue e a integración continua son evidencias admisibles de R6. |
+
+Os criterios, os pesos e a escala non cambian con esta revisión. A versión
+aplicable comunícase pola aula virtual e non introduce esixencias
+retroactivas.
