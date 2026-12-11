@@ -12,11 +12,9 @@
 > - ¿Que condicións de uso, licenzas e trámites fiscais ou laborais afectarían
 >   á súa posta en marcha? ¿Que riscos de traballo e medidas preventivas hai?
 >
-> Identifica a procedencia das dependencias e as fontes da información.
-> Xustifica os custos cero e os casos que non se aplican; non inventes obrigas
-> nin necesitas contratar servizos ou solicitar axudas reais.
+> Cita fontes e procedencia das dependencias. Xustifica os custos cero e o que
+> non se aplique. Non necesitas contratar servizos nin solicitar axudas reais.
 >
-> **Exemplo de acción:** prepara unha táboa de recursos coas horas estimadas,
-> o custo inicial, o custo de uso e a forma de conseguilos.
+> **Exemplo:** táboa con recurso, horas, custo inicial, custo de uso e obtención.
 
 ## Desenvolvemento

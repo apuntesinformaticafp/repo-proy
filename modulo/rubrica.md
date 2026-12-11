@@ -6,19 +6,14 @@
 na [guía](guia.md) e os criterios oficiais, no
 [anexo da programación](programacion.md#anexo-curricular).
 
-A [folla individual](tribunal/hoja-individual.md) e a
-[folla de consolidación](tribunal/hoja-consolidacion.md) rexistran evidencias,
-puntos e xustificacións, sen requisitos adicionais. O
-[fluxo de traballo](guia.md#fluxo-de-traballo) distingue o informe previo
-do repositorio, de ata 6 puntos, da valoración final.
-
-As rutas das evidencias (`docs/`, `proyecto/README.md`, `proyecto/src/`,
-`proyecto/tests/` e `proyecto/datos/`) son relativas á raíz do repositorio.
+As follas [individual](tribunal/hoja-individual.md) e
+[de consolidación](tribunal/hoja-consolidacion.md) rexistran a valoración.
+A [guía](guia.md#fluxo-de-traballo) explica o proceso. As rutas de evidencias
+parten da raíz do repositorio.
 
 ## 0. Resumo nunha páxina
 
-Consulta rápida. Manda o articulado das seccións 1 a 5; se hai dúbida,
-aplícase o texto detallado.
+Consulta rápida. En caso de dúbida, aplícanse as seccións 1 a 5.
 
 | Indicador | Que se valora                                                                 | Puntos |
 | --------- | ----------------------------------------------------------------------------- | -----: |
@@ -32,17 +27,16 @@ aplícase o texto detallado.
 | P2        | Exposición e respostas                                                        |    1,5 |
 | D1        | Preparación da versión e demostración do MVP                                  |      2 |
 
-Cada indicador puntúase nun nivel —Insuficiente 0,25; Básico 0,5;
-Adecuado 0,75; Avanzado 1— multiplicado polo seu máximo. Sen evidencia
-avaliable, cero. Puntúan tres membros do tribunal e faise a media. Apróbase
-con 5 ou máis no total, sen mínimos por bloque.
+Cada indicador recibe un nivel da escala seguinte. Puntúan tres membros
+do tribunal e faise a media. Apróbase cunha **nota oficial de 5 ou máis,
+tras o redondeo establecido**, sen mínimos por bloque.
 
 ## 1. Estrutura e escala
 
 | Bloque       | Indicadores                                       | Máximo |
 | ------------ | ------------------------------------------------- | -----: |
 | Repositorio  | R1–R6: un punto cada un                           |      6 |
-| Presentación | P1: síntese, 0,5; P2: exposición e respostas, 1,5 |      2 |
+| Presentación | P1: síntese, 0,5. P2: exposición e respostas, 1,5 |      2 |
 | Demo         | D1: construción/preparación e demostración do MVP |      2 |
 | **Total**    |                                                   | **10** |
 
@@ -56,18 +50,16 @@ con 5 ou máis no total, sen mínimos por bloque.
 
 **Puntos = máximo do indicador × coeficiente do nivel.**
 
-Os **tres membros do tribunal** puntúan cada indicador. A persoa titora
-acompaña e coordina, pero non puntúa. A proposta automatizada non conta
-como outra valoración.
+Puntúan **tres membros do tribunal**. A titoría coordina, pero non puntúa.
+A proposta automatizada tampouco entra na media.
 
-Para cada indicador faise a media aritmética dos seus puntos:
-`media_i = (T1_i + T2_i + T3_i) / 3`. A media pode quedar entre dous niveis
-da escala; non se forza a un nivel nin se redondea. Súmanse as nove medias,
-sen redondear indicadores nin subtotais.
+Para cada indicador, `media_i = (T1_i + T2_i + T3_i) / 3`.
+Súmanse as nove medias sen axustalas a niveis nin redondear indicadores
+ou subtotais.
 
 Só o total S se redondea ao **enteiro máis próximo, co medio punto cara
 arriba**. Para unha cualificación numérica entre 1 e 10:
-`nota = max(1, floor(S + 0.5))`. Así, 4,49 → 4; 4,50 → 5; 7,50 → 8.
+`nota = max(1, floor(S + 0.5))`. Así, 4,49 → 4, 4,50 → 5 e 7,50 → 8.
 Non se utiliza `ceil` nin redondeo bancario.
 
 Apróbase coa **nota oficial igual ou superior a 5**, sen mínimos
@@ -85,9 +77,9 @@ sen atribuír cero á casilla nin substituíla pola do tutor ou a automatizada.
 
 | Nivel        | Descriptor                                                                                                                                                                                        |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Insuficiente | A necesidade é xenérica ou pouco xustificada; non se entende a quen se dirixe a solución, que resolve ou cal é o alcance viable.                                                                  |
-| Básico       | Identifica un contexto profesional e destinatarios concretos; caracteriza brevemente o sector; define obxectivos, fases, exclusións e un alcance viable, considerando unha alternativa relevante. |
-| Adecuado     | Relaciona a necesidade coa organización e funcións de empresas tipo, demandas e oportunidades do sector; compara alternativas e xustifica alcance e viabilidade con información pertinente.       |
+| Insuficiente | A necesidade é xenérica ou pouco xustificada. Non se entende a quen se dirixe a solución, que resolve ou cal é o alcance viable.                                                                  |
+| Básico       | Identifica un contexto profesional e destinatarios concretos. Caracteriza brevemente o sector. Define obxectivos, fases, exclusións e un alcance viable, considerando unha alternativa relevante. |
+| Adecuado     | Relaciona a necesidade coa organización e funcións de empresas tipo, demandas e oportunidades do sector. Compara alternativas e xustifica alcance e viabilidade con información pertinente.       |
 | Avanzado     | Contrasta fontes e supostos decisivos, fundamenta a elección e identifica incertezas e condicións que obrigarían a revisar o alcance, sen necesitar máis funcionalidades.                         |
 
 ### R2. Deseño técnico e datos — 1 punto
@@ -98,8 +90,8 @@ sen atribuír cero á casilla nin substituíla pola do tutor ou a automatizada.
 | Nivel        | Descriptor                                                                                                                                                                                         |
 | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Insuficiente | O deseño non permite comprender os compoñentes, as relacións ou os datos, ou contradí o alcance en aspectos esenciais.                                                                             |
-| Básico       | Explica compoñentes e interaccións, o almacén de datos, a estrutura esencial e o acceso; identifica os aspectos de calidade relevantes.                                                            |
-| Adecuado     | Permite seguir un percorrido de datos entre interface, lóxica e persistencia; xustifica as decisións e contempla os aspectos pertinentes de integridade, seguridade, usabilidade e accesibilidade. |
+| Básico       | Explica compoñentes e interaccións, o almacén de datos, a estrutura esencial e o acceso. Identifica os aspectos de calidade relevantes.                                                            |
+| Adecuado     | Permite seguir un percorrido de datos entre interface, lóxica e persistencia. Xustifica as decisións e contempla os aspectos pertinentes de integridade, seguridade, usabilidade e accesibilidade. |
 | Avanzado     | Contrasta alternativas e compromisos, identifica riscos e xustifica os controis e as decisións principais, distinguindo o deseñado do implementado.                                                |
 
 Un bo deseño documentado non acredita por si mesmo funcionamento: iso
@@ -113,7 +105,7 @@ compróbase na demo.
 | Nivel        | Descriptor                                                                                                                                                                                           |
 | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Insuficiente | Omite recursos, custos, financiamento ou condicionantes relevantes, ou nega a súa existencia sen análise.                                                                                            |
-| Básico       | Identifica recursos materiais e humanos, estima custos e financiamento e examina obrigas fiscais, laborais e preventivas, axudas e licenzas; xustifica os casos sen custo ou sen aplicación directa. |
+| Básico       | Identifica recursos materiais e humanos, estima custos e financiamento e examina obrigas fiscais, laborais e preventivas, axudas e licenzas. Xustifica os casos sen custo ou sen aplicación directa. |
 | Adecuado     | Presenta unha estimación coherente co alcance, distingue desembolsos e outros custos e apoia os condicionantes e axudas en fontes identificables.                                                    |
 | Avanzado     | Analiza os supostos económicos e legais decisivos e o efecto dunha variación sobre a viabilidade, sen unha análise empresarial innecesaria.                                                          |
 
@@ -142,7 +134,7 @@ analízanse e xustifícanse os pertinentes.
 | Nivel        | Descriptor                                                                                                                             |
 | ------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
 | Insuficiente | Non permite reconstruír o avance e as decisións esenciais, ou non define como xestionar incidencias e cambios.                         |
-| Básico       | Define detección, resolución e rexistro de incidencias e cambios; conserva as revisións e decisións esenciais.                         |
+| Básico       | Define detección, resolución e rexistro de incidencias e cambios. Conserva as revisións e decisións esenciais.                         |
 | Adecuado     | Contrasta avance e plan e xustifica axustes e consecuencias. Se non houbo cambios relevantes, explica esa estabilidade con evidencias. |
 | Avanzado     | Detecta anticipadamente desviacións ou riscos, compara opcións e fundamenta decisións que preservan os obxectivos esenciais.           |
 
@@ -157,19 +149,17 @@ preparación dos datos, probas e rexistros.
 | Nivel        | Descriptor                                                                                                                                                                                                                                                   |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Insuficiente | Afirma funcionamento sen comprobacións claras ou as instrucións non permiten preparar e revisar a versión entregada.                                                                                                                                         |
-| Básico       | Identifica versión e requisitos e documenta como construír ou preparar, cargar datos ficticios e executar; define comprobacións, indicadores e rexistros, participación de usuarios e control do prego cando exista; distingue resultados reais e previstos. |
-| Adecuado     | O procedemento é reproducible con ferramentas e dependencias identificadas; relaciona comprobacións e obxectivos e documenta condicións, resultados, fallos e límites; inclúe os documentos de participación de usuarios e control das condicións acordadas. |
+| Básico       | Identifica versión e requisitos e documenta como construír ou preparar, cargar datos ficticios e executar. Define comprobacións, indicadores e rexistros, participación de usuarios e control do prego cando exista. Distingue resultados reais e previstos. |
+| Adecuado     | O procedemento é reproducible con ferramentas e dependencias identificadas. Relaciona comprobacións e obxectivos e documenta condicións, resultados, fallos e límites. Inclúe os documentos de participación de usuarios e control das condicións acordadas. |
 | Avanzado     | Xustifica as comprobacións e os seus límites, permite reconstruír o contorno de revisión e deriva melloras concretas das discrepancias, sen depender de instrucións verbais non documentadas.                                                                |
 
-Valórase a reproducibilidade documentada, non a mera existencia dun script
-ou dun ficheiro de bloqueo. Non se prescribe unha tecnoloxía nin unha
-construción binaria bit a bit. Sen MVP, valóranse os procedementos e
-documentos existentes, sen atribuír resultados de execución inexistentes.
-Non se esixe unha persoa cliente real.
+Valórase o procedemento documentado. Scripts, bloqueos, despregamento e CI
+poden apoialo, pero a súa presenza non dá puntos por si mesma. Non se esixen
+despregamento, CI, unha tecnoloxía concreta, binarios idénticos bit a bit
+nin unha persoa cliente real.
 
-O despregue, local ou remoto, e a integración continua son evidencias
-admisibles de R6. Non se esixen, non substitúen a reproducibilidade
-documentada e non suman por si mesmos.
+Sen MVP, valórase a documentación existente sen atribuír execucións non
+realizadas. O despregamento, se o hai, pode ser local ou remoto.
 
 ## 3. Presentación — 2 puntos
 
@@ -185,12 +175,9 @@ documentada e non suman por si mesmos.
 | Adecuado     | Selecciona o esencial en dúas páxinas, explica as decisións de planificación e control e relaciona resultados, límites e melloras coas evidencias.      |
 | Avanzado     | Sintetiza criticamente: distingue feitos, supostos e pendentes e fundamenta conclusións e melloras sen repetir a documentación.                         |
 
-Puntúase a síntese comunicativa, non de novo a calidade técnica.
-A falta de papel non implica cero automático se hai PDF avaliable.
-
-O tribunal le a síntese impresa nos primeiros cinco minutos da franxa,
-antes da exposición e sen consumir o seu tempo. A convocatoria indica
-o número de copias.
+Puntúase a síntese comunicativa, sen repetir a nota técnica.
+A falta de papel non implica cero se hai PDF avaliable. A lectura previa
+e as copias réxense polo [calendario](calendario.md).
 
 ### P2. Exposición e respostas — 1,5 puntos
 
@@ -205,11 +192,10 @@ o número de copias.
 | Avanzado     | Razoa sobre alternativas e consecuencias ante escenarios novos, recoñece límites e mantén unha explicación clara e proporcionada. |
 
 Os nervios ou necesitar aclaración dunha pregunta non implican insuficiencia.
-Sen exposición e respostas, cero en P2; P1 e os demais bloques mantéñense.
+Sen exposición e respostas, cero en P2. P1 e os demais bloques mantéñense.
 
-A exposición está prevista para todo o alumnado polo currículo. Esta regra
-de puntuación non a converte en optativa: as incidencias de participación
-tramítanse polo procedemento do centro, segundo a programación.
+A exposición está prevista para todo o alumnado polo currículo. As incidencias
+de participación tramítanse segundo a programación, sen convertela en optativa.
 
 ## 4. Demo — 2 puntos
 
@@ -218,39 +204,36 @@ tramítanse polo procedemento do centro, segundo a programación.
 **Evidencias:** construción ou preparación desde unha etiqueta/commit,
 arranque e demostración con datos ficticios e persistencia real.
 
-É unha comprobación práctica complementaria do deseño e a validación
-(CA2.8–CA2.9 e CA4.1–CA4.2), non unha segunda puntuación polos documentos
-nin un criterio curricular novo.
+Complementa a valoración documental de CA2.8–CA2.9 e CA4.1–CA4.2 coa
+execución práctica, sen repetir puntos polos documentos nin crear outro CA.
 
 | Nivel        | Descriptor                                                                                                                                                                                                                                                  |
 | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Insuficiente | Mostra unha parte executable pero non permite relacionar o executado coa versión entregada, completar o percorrido esencial ou comprobar a persistencia; non explica suficientemente erros ou simulacións.                                                  |
-| Básico       | Identifica a versión, móstraa construíndo ou preparando e arranca a aplicación; completa un percorrido esencial con datos ficticios, identifica o almacén e comproba persistencia entre execucións ou sesións; distingue partes reais, simuladas e límites. |
-| Adecuado     | Ademais, comproba un erro ou límite pertinente, explica os resultados e permite seguir a relación entre operación e datos almacenados; o proceso de preparación e execución é claro e repetible.                                                            |
-| Avanzado     | Contrasta os riscos ou supostos máis relevantes mediante comprobacións seleccionadas, interpreta resultados e responde a unha variación razoable da proba; mostra control do proceso, non máis funcionalidades nin infraestrutura máis complexa.            |
+| Insuficiente | Mostra unha parte executable pero non permite relacionar o executado coa versión entregada, completar o percorrido esencial ou comprobar a persistencia. Non explica suficientemente erros ou simulacións.                                                  |
+| Básico       | Identifica a versión, móstraa construíndo ou preparando e arranca a aplicación. Completa un percorrido esencial con datos ficticios, identifica o almacén e comproba persistencia entre execucións ou sesións. Distingue partes reais, simuladas e límites. |
+| Adecuado     | Ademais, comproba un erro ou límite pertinente, explica os resultados e permite seguir a relación entre operación e datos almacenados. O proceso de preparación e execución é claro e repetible.                                                            |
+| Avanzado     | Contrasta os riscos ou supostos máis relevantes mediante comprobacións seleccionadas, interpreta resultados e responde a unha variación razoable da proba. Mostra control do proceso, non máis funcionalidades nin infraestrutura máis complexa.            |
 
-Nunha aplicación interpretada, preparar o contorno e iniciar a versión
-identificada equivale á preparación executable; non se obriga a producir
-un binario. O despregamento pode ser local. Se se utiliza unha versión
-despregada, deberá identificarse e vincularse ao código entregado.
+Nas aplicacións interpretadas abonda con preparar o contorno e iniciar a
+versión identificada. Non se esixe un binario. O despregamento pode ser local
+e debe vincularse ao código entregado. Unha URL ou un binario sen procedencia
+comprobable non abondan.
 
-Pode prepararse antes a descarga inicial de dependencias, declarándoo.
-Non é necesario reinstalar todo o contorno durante a demo. Non chega con
-ensinar un binario de procedencia non comprobable ou unha URL sen versión.
+Podes descargar dependencias antes, declarándoo. Non é necesario reinstalar
+todo o contorno durante a demo.
 
-**Sen demo avaliable: cero en D1.** Un fallo non determina un cero automático:
-valórase o comprobado e os seus límites sen descontos adicionais improvisados.
-As incidencias rexístranse coas evidencias comprobadas. Unha comprobación
-adicional, se é necesaria, tramítase conforme ao procedemento do centro
-e dentro dos prazos da convocatoria; non se garante unha segunda demo.
+**Sen demo avaliable: cero en D1.** Ante un fallo, rexístrase o comprobado
+e valórase cos seus límites, sen cero automático nin descontos adicionais.
+As comprobacións adicionais tramítanse polo procedemento do centro e nos
+prazos da convocatoria. Non se garante unha segunda demo.
 
 ## 5. Aplicación común e revisión automatizada
 
-### Que ten que existir para poder avaliar
+<a id="que-ten-que-existir-para-poder-avaliar"></a>
 
-Non engade requisitos nin funciona como mínimo de aprobado: reúne nun
-sitio as evidencias que xa piden R1–R6, P1, P2 e D1, para que se poidan
-comprobar antes de entregar.
+### Evidencias para avaliar
+
+Resumo do previsto nos indicadores, non mínimos independentes de aprobado:
 
 - Unha versión identificable do repositorio (etiqueta ou commit),
   accesible para a corrección.
@@ -262,41 +245,31 @@ comprobar antes de entregar.
   esixa.
 - Presenza na franxa asignada para a exposición e a demo.
 
-Se falta algún elemento, aplícase o xa establecido: cero no indicador sen
-evidencia e valoración dos demais coa evidencia existente. A ausencia non
-xera descontos fóra da escala.
+### Regras comúns
 
-Regras xerais:
-
-- Sen evidencia avaliable, cero no indicador correspondente. Evidencia
-  incompleta non equivale automaticamente a ausencia.
-- Asígnase o nivel máis alto cuxos elementos esenciais estean acreditados,
-  identificando os cumpridos e os ausentes. Non hai medias ocultas por CA.
-- Cada nivel terá xustificación breve e evidencia localizable: ruta,
-  sección, proba ou actuación. Non se aplicarán descontos fixos adicionais.
-- A automatización propoñerá R1–R6 sobre a versión identificada, distinguindo
-  comprobacións obxectivas e interpretación asistida; non inventará evidencias.
-- Un aspecto non comprobable pola ferramenta pasa a revisión docente: non
-  é automaticamente cero. A revisión manual coa mesma rúbrica cobre os
-  aspectos non comprobados por ferramentas automatizadas validadas.
-- A persoa responsable revisa; o tribunal refrenda ou corrixe razoadamente.
-  P2 e D1 requiren observación humana; P1 valora a síntese, non só o formato.
-- Os tres membros puntúan por separado; a titoría revisa e consolida sen
-  outorgar unha cuarta puntuación. As discrepancias deben ter evidencias
-  e xustificación, sen substituír a media por unha nota de consenso distinta.
+- **Nivel:** o máis alto cuxos elementos esenciais estean acreditados.
+  Xustifícao con evidencia localizable e indica o cumprido e o ausente.
+- **Carencias:** sen evidencia avaliable, cero no indicador. Evidencia
+  incompleta non equivale a ausencia. Os demais indicadores valóranse coa
+  súa evidencia, sen descontos adicionais nin medias ocultas por CA.
+- **Automatización:** propón R1–R6 sobre a versión identificada, separando
+  comprobacións obxectivas e interpretación asistida. Non inventa evidencias.
+  O non comprobado polas ferramentas validadas pasa a revisión humana coa
+  mesma rúbrica, non a cero.
+- **Revisión:** a persoa responsable revisa a proposta e o tribunal refréndaa
+  ou corríxea con evidencias e xustificación. P2 e D1 requiren observación
+  humana. P1 valora a síntese, non só o formato.
+- **Valoracións:** os tres membros puntúan por separado. As discrepancias
+  xustifícanse, sen substituír a media por unha nota de consenso. A titoría
+  revisa e consolida sen engadir unha cuarta puntuación.
 - Non se executará código sen illamento e autorización nin se enviarán
   contidos persoais ou confidenciais a servizos externos sen autorización.
 - Os informes e valoracións individuais son privados, non parte da plantilla.
 
-R2 valora o deseño, R6 os procedementos e as evidencias documentadas e D1 a
-execución observada. Compartir unha referencia curricular non autoriza a
-contar dúas veces o mesmo mérito. Na folla deixarase constancia do aspecto
-distinto comprobado en cada indicador.
-
-A lista de CA da folla serve para comprobar cobertura, non para establecer
-un aprobado independente en cada criterio. Unha carencia deberá quedar
-visible na xustificación do nivel do indicador ao que pertence, sen crear
-descontos fóra da escala.
+**Sen dobre cómputo:** R2 valora deseño, R6 validación documentada e D1
+execución observada. Indica o aspecto distinto comprobado en cada un.
+Os CA permiten revisar cobertura, non crean aprobados independentes.
+As carencias xustifican o nivel do indicador, sen descontos fóra da escala.
 
 ## 6. Exemplos de cálculo
 
@@ -307,33 +280,24 @@ descontos fóra da escala.
 | Repositorio e presentación adecuados, sen demo                |         4,5 |   0,375 |      1,125 |    0 |    **6** |
 | Repositorio avanzado, síntese básica, sen exposición nin demo |           6 |    0,25 |          0 |    0 | **6,25** |
 
-As notas son exemplos, non presuncións sobre un proxecto real. O último
-caso ilustra o aprobado global sen mínimos, non que calquera texto ben
-presentado mereza seis puntos.
-
-Os totais da táboa son puntuacións internas antes de redondear: 5 → 5;
-7,5 → 8; 6 → 6; 6,25 → 6. As valoracións por nivel representan casos nos
-que os tres membros coinciden.
+Os exemplos supoñen que os tres membros coinciden e mostran totais internos.
+As notas oficiais serían 5, 8, 6 e 6, respectivamente. O último caso ilustra
+o aprobado global sen mínimos. Un texto ben presentado non acredita por
+si só o nivel avanzado.
 
 ## 7. Organización e devolución
 
-O [calendario](calendario.md) fixa a organización común: cinco minutos
-iniciais de lectura, ata quince minutos de exposición **incluíndo a demo**
-e ata dez minutos de preguntas.
-
-O informe final identifica a versión avaliada, as tres puntuacións por
-indicador, as medias, o total sen redondear, a cualificación oficial e as
-melloras necesarias. As actuacións de recuperación céntranse nesas melloras
-e nos prazos da convocatoria comunicados pola aula virtual.
-
-Os rexistros cubertos consérvanse en formato dixital nun espazo privado.
-As follas en papel, se se usan, son apoio temporal.
+A [guía](guia.md#fluxo-de-traballo) detalla informes, consolidación, arquivo
+privado e recuperación. O [calendario](calendario.md) fixa os tempos.
+O informe final recolle versión, tres puntuacións por indicador, medias,
+total sen redondear, nota oficial e melloras.
 
 ## 8. Historial de cambios
 
-| Data       | Cambio                                                                                                                                                          |
-| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 2026-12-10 | Engádese o resumo dunha páxina e a listaxe única de evidencias para avaliar; aclárase que o despregue e a integración continua son evidencias admisibles de R6. |
+| Data       | Cambio                                                                                                                                                                                     |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 2026-12-10 | Engádese o resumo dunha páxina e a listaxe única de evidencias para avaliar. Aclárase que o despregue e a integración continua son evidencias admisibles de R6.                            |
+| 2026-12-11 | Simplifícanse explicacións e referencias. O resumo precisa que o aprobado se determina coa nota oficial tras redondear. Consérvanse os descriptores, con axustes nos signos de puntuación. |
 
 Os criterios, os pesos e a escala non cambian con esta revisión. A versión
 aplicable comunícase pola aula virtual e non introduce esixencias

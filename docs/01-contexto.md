@@ -10,10 +10,7 @@
 > - ¿Que mellora ou oportunidade achega a túa solución?
 > - ¿Que alternativas existen e en que información te apoias para escoller?
 >
-> Identifica funcións e responsabilidades sen incluír datos persoais. Usa
-> fontes ou observacións pertinentes, tamén nun contexto simulado.
->
-> **Exemplo de acción:** debuxa o proceso actual, sinala onde aparece o
-> problema e identifica quen se beneficiaría de resolvelo.
+> Apoia a explicación en fontes ou observacións, tamén nun contexto simulado.
+> Identifica funcións e responsabilidades sen datos persoais.
 
 ## Desenvolvemento

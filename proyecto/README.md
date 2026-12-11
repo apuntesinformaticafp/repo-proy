@@ -1,34 +1,32 @@
 # Instrucións técnicas do proxecto
 
-<!-- Completa este README coas instrucións reais do teu proxecto.
-As 350 palabras son unha orientación, non un límite por arquivo. O texto
-propio suma ao máximo global de 3.000 palabras xunto cos oito apartados
-de docs/, cunha referencia orientativa conxunta de 2.000. Os comandos
-executables non computan. Non dupliques a documentación de ../docs/.
-As instrucións deben indicar que comandos se executan desde proyecto/
-e cales, de ser o caso, desde a raíz do repositorio. -->
+> **Instrucións · Extensión orientativa: 350 palabras**
+>
+> Substitúe estas indicacións polos pasos reais para preparar e executar o
+> proxecto. Indica o directorio de cada comando. Enlaza a documentación de
+> `docs/` cando corresponda, sen duplicala.
+>
+> O texto propio computa no [máximo global](../docs/README.md#que-conta-no-límite).
+> Os comandos executables non computan. Retira as indicacións ao completar.
 
 ## Versión e requisitos
 
-<!-- Identifica a versión entregada, as ferramentas e versións necesarias.
-Non inclúas nomes, correos, rutas persoais nin credenciais. -->
+> Identifica a etiqueta ou commit, as ferramentas e as súas versións.
+> Usa configuración de exemplo sen datos persoais nin credenciais.
 
 ## Preparación e construción
 
-<!-- Explica os comandos reais para instalar dependencias e construír ou
-preparar a aplicación desde o código fonte. Non inventes comandos:
-adapta esta sección á tecnoloxía elixida.
-Indica onde se xera a saída local, que non se versionará. -->
+> Indica os comandos para instalar dependencias e construír ou preparar a
+> aplicación desde as fontes. Identifica a saída local, que non se versionará.
 
 ## Datos e execución
 
-<!-- Indica como configurar valores locais sen segredos versionados,
-preparar o almacén con datos ficticios e iniciar a aplicación.
-Explica onde persisten os datos e como deter e reiniciar sen perdelos. -->
+> Explica a configuración local sen segredos versionados, a preparación de
+> datos ficticios e o arranque. Indica onde persisten os datos e como deter
+> e reiniciar a aplicación sen perdelos.
 
 ## Comprobación
 
-<!-- Indica como executar as probas e completar o percorrido esencial.
-Enlaza ../docs/07-validacion.md e identifica as limitacións coñecidas.
-Se hai unha operación destrutiva de reinicio ou limpeza dos datos,
-identifícaa e sepáraa do arranque normal. -->
+> Indica como executar as probas e completar o percorrido esencial.
+> Enlaza a [validación e os límites coñecidos](../docs/07-validacion.md).
+> Se hai operacións que borran datos, identifícaas e sepáraas do arranque normal.

@@ -2,17 +2,14 @@
 
 **Rexistro consolidado · repo-proy · Curso 2026–2027**
 
-Crear unha copia deste modelo e aplicar a [rúbrica](../rubrica.md), sen
-criterios nin pesos adicionais. A copia cuberta é privada: non se incorpora
-ao repositorio público nin ao do estudante.
+Completar unha copia coa [rúbrica](../rubrica.md) e as
+[follas individuais](hoja-individual.md). Conservar orixinais e correccións
+xustificadas e consolidar os puntos na folla de cálculo privada.
 
-Reunir as [follas individuais](hoja-individual.md), conservar as correccións
-xustificadas e consolidar as puntuacións na folla de cálculo privada.
-Este rexistro non é unha valoración adicional. O
-[fluxo da guía](../guia.md#fluxo-de-traballo) explica o procedemento.
-
-O arquivo é dixital e privado; o papel é apoio temporal. A validación
-segue o procedemento institucional, sen obriga de arquivo permanente en papel.
+Esta folla non engade outra valoración. O arquivo é dixital e privado,
+fóra do repositorio público e do estudante. O papel é apoio temporal.
+A validación segue o procedemento institucional descrito na
+[guía](../guia.md#fluxo-de-traballo).
 
 ## 1. Referencia da avaliación
 
@@ -26,9 +23,9 @@ segue o procedemento institucional, sen obriga de arquivo permanente en papel.
 | Referencia privada do informe automatizado, se existe              |                     |
 | Estado do rexistro: proposta / revisión / valoración final         |                     |
 
-Non se incorporan nomes, correos, URLs privadas nin credenciais a este modelo.
-As correspondencias de identidade e a formalización nominal do tribunal
-consérvanse polos procedementos institucionais restrinxidos que correspondan.
+As identidades e a composición nominal do tribunal constan nos rexistros
+institucionais restrinxidos. Non engadir nomes, correos, URLs privadas nin
+credenciais a este modelo.
 
 ## 2. Escala común
 
@@ -40,15 +37,13 @@ consérvanse polos procedementos institucionais restrinxidos que correspondan.
 | Adecuado                |        0,75 |
 | Avanzado                |           1 |
 
-Puntos = máximo × coeficiente. Marcar como **pendente** o que aínda non foi
-revisado ou observado: pendente non significa cero. Usar cero só cando
-corresponda a ausencia de evidencia avaliable segundo a rúbrica.
+**Puntos = máximo × coeficiente.** Marcar como **pendente** o non revisado.
+Cero corresponde á ausencia de evidencia avaliable, non ao pendente.
 
 ## 3. Proposta automatizada do repositorio
 
-Usar esta táboa se hai unha proposta automatizada validada. Noutro caso,
-revisar manualmente coa mesma rúbrica. A ausencia ou o fallo da ferramenta
-non penaliza o alumnado.
+Se hai proposta automatizada validada, rexistrala aquí. Noutro caso, revisar
+manualmente coa mesma rúbrica. O fallo ou ausencia da ferramenta non penaliza.
 
 | Indicador                                       | Máximo | Nivel proposto | Puntos propostos | Evidencia localizable e xustificación | Límites / pendente de revisión |
 | ----------------------------------------------- | -----: | -------------- | ---------------- | ------------------------------------- | ------------------------------ |
@@ -60,15 +55,14 @@ non penaliza o alumnado.
 | R6 · Validación documentada e reproducibilidade |      1 |                |                  |                                       |                                |
 | **Subtotal proposto, non definitivo**           |  **6** |                |                  |                                       |                                |
 
-O informe identificará a versión, as comprobacións realizadas, os resultados
-e os seus límites. Non se trasladan automaticamente os puntos á nota final.
+O informe identifica versión, comprobacións, resultados e límites.
+Os puntos non se trasladan automaticamente á nota final.
 
 ## 4. Valoración revisada polo profesorado e polo tribunal
 
-Trasladar as puntuacións das follas individuais de **T1, T2 e T3**,
-con referencia ao nivel, descriptor e evidencia de cada unha. Se difiren da
-proposta automatizada, xustificar a diferenza. A proposta non se suma nin
-se promedia como unha cuarta valoración. **A persoa titora non puntúa.**
+Trasladar os puntos de **T1, T2 e T3**, referenciando nivel, descriptor e
+evidencia. Xustificar as diferenzas coa proposta automatizada.
+**Nin a titoría nin a proposta engaden unha cuarta puntuación.**
 
 | Indicador                                         | Máximo | Puntos T1 | Puntos T2 | Puntos T3 | Media | Evidencia / referencias ás follas e correccións |
 | ------------------------------------------------- | -----: | --------- | --------- | --------- | ----- | ----------------------------------------------- |
@@ -83,10 +77,9 @@ se promedia como unha cuarta valoración. **A persoa titora non puntúa.**
 | D1 · Preparación da versión e demostración do MVP |      2 |           |           |           |       |                                                 |
 
 `media_i = (puntos_T1_i + puntos_T2_i + puntos_T3_i) / 3`.
-Non converter a media a un nivel discreto nin redondeala. As follas individuais
-conservan os niveis e coeficientes orixinais. Unha casilla pendente debe
-resolverse antes de pechar a nota; non se substitúe por cero nin pola
-valoración do tutor ou da ferramenta.
+Non axustar a media a un nivel nin redondeala. Conservar niveis e coeficientes
+nas follas individuais. Resolver as casillas pendentes antes de pechar a nota,
+sen substituílas por cero nin pola valoración do tutor ou da ferramenta.
 
 ### Resumo da puntuación
 
@@ -100,41 +93,37 @@ valoración do tutor ou da ferramenta.
 | Resultado: nota oficial igual ou superior a 5 |        |                          |
 
 S é a suma das nove medias. Só se redondea ese total ao enteiro máis próximo,
-co medio punto cara arriba: 4,49 → 4; 4,50 → 5; 7,50 → 8. Non usar `ceil`
+co medio punto cara arriba: 4,49 → 4, 4,50 → 5 e 7,50 → 8. Non usar `ceil`
 nin redondeo bancario. Non calcular unha nota final con indicadores pendentes.
 O aprobado compróbase sobre a nota oficial, non esixindo 5 antes de redondear.
 
 ## 5. Rexistro de presentación e demo
 
-Estas observacións sustentan os indicadores, non crean subpuntos nin
-penalizacións novas.
+Rexistrar evidencias para os indicadores, sen subpuntos nin penalizacións novas.
 
-| Actuación observada                                           | Evidencia e observación |
-| ------------------------------------------------------------- | ----------------------- |
-| Síntese: versión, extensión e correspondencia documental      |                         |
-| Exposición: explicación e comprensión das decisións           |                         |
-| Preguntas formuladas e fundamento das respostas               |                         |
-| Demo: versión concreta e relación co código entregado         |                         |
-| Construción ou preparación e arranque; pasos preparados antes |                         |
-| Percorrido funcional esencial                                 |                         |
-| Almacén real e persistencia con datos ficticios               |                         |
-| Comprobación de erro, límite ou variación, cando se mostre    |                         |
-| Partes simuladas, limitacións e resultados non comprobados    |                         |
-| Incidencias e comprobacións que si se puideron realizar       |                         |
+| Actuación observada                                         | Evidencia e observación |
+| ----------------------------------------------------------- | ----------------------- |
+| Síntese: versión, extensión e correspondencia documental    |                         |
+| Exposición: explicación e comprensión das decisións         |                         |
+| Preguntas formuladas e fundamento das respostas             |                         |
+| Demo: versión concreta e relación co código entregado       |                         |
+| Construción, preparación e arranque. Pasos preparados antes |                         |
+| Percorrido funcional esencial                               |                         |
+| Almacén real e persistencia con datos ficticios             |                         |
+| Comprobación de erro, límite ou variación, cando se mostre  |                         |
+| Partes simuladas, limitacións e resultados non comprobados  |                         |
+| Incidencias e comprobacións que si se puideron realizar     |                         |
 
-Unha incidencia debe describirse antes de asignar o nivel. Non implica un
-cero automático, unha segunda oportunidade automática nin un desconto fixo.
-Non facer demo e non facer exposición rexístranse separadamente.
+Describir as incidencias antes de asignar o nivel, sen cero ou segunda
+oportunidade automáticos nin descontos fixos. Rexistrar por separado
+a ausencia de demo e de exposición.
 
 ## 6. Comprobación de cobertura dos criterios
 
-Para cada CA anotar **evidencia e grao de cobertura**: acreditado,
-parcial, sen evidencia ou pendente. Estas etiquetas son un apoio de revisión,
-non niveis de nota adicionais nin condicións independentes de superación.
-
-Os literais completos figuran no [anexo curricular](../programacion.md#anexo-curricular). Todos
-teñen un indicador principal. En D1 rexístrase a execución práctica, non
-unha segunda nota polo mesmo documento.
+Anotar **evidencia e cobertura**: acreditado, parcial, sen evidencia ou pendente.
+Non son notas nin mínimos adicionais. Os literais están no
+[anexo curricular](../programacion.md#anexo-curricular). D1 recolle a execución,
+sen volver puntuar os documentos.
 
 | CA     | Indicador principal | Evidencia / grao de cobertura / carencia relevante |
 | ------ | ------------------- | -------------------------------------------------- |
@@ -184,18 +173,12 @@ unha segunda nota polo mesmo documento.
 
 ## 7. Peche e devolución
 
-- [ ] Revisouse a versión declarada e identificouse a rúbrica aplicable.
-- [ ] Cada indicador ten as tres valoracións individuais e a súa xustificación.
-- [ ] Contrastouse a proposta automatizada e xustificáronse as correccións.
-- [ ] Revisáronse os 43 CA sen introducir mínimos por criterio.
-- [ ] Diferenciáronse deseño, validación documentada e execución demostrada.
-- [ ] Calculáronse as medias T1–T3 e a suma 6 + 2 + 2 sen redondeos intermedios.
-- [ ] A titoría e a proposta automatizada non contan como puntuacións adicionais.
-- [ ] Non se introduciron descontos nin requisitos non publicados.
-- [ ] As incidencias, discrepancias e actuacións pendentes quedaron rexistradas.
-- [ ] Só se redondeou o total ao enteiro máis próximo, co medio punto cara arriba.
-- [ ] O aprobado comprobouse coa nota oficial igual ou superior a 5.
-- [ ] A copia cuberta gardouse no espazo docente privado.
+- [ ] Versión e rúbrica identificadas. Tres valoracións xustificadas por indicador.
+- [ ] Proposta contrastada, se existe. Correccións, incidencias e discrepancias rexistradas.
+- [ ] Cobertura dos 43 CA revisada, sen mínimos adicionais nin dobre cómputo entre R2, R6 e D1.
+- [ ] Cálculo comprobado: só T1–T3, sen pendentes nin redondeos intermedios. Redondeo final e aprobado segundo o apartado 4.
+- [ ] Sen requisitos nin descontos novos. Actuacións pendentes documentadas.
+- [ ] Orixinais e consolidación gardados no arquivo privado.
 
 ### Devolución breve
 

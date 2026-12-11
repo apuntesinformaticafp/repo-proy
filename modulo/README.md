@@ -7,11 +7,10 @@ profesorado. [Volver ao inicio](../README.md).
 
 ## Aplicación da documentación
 
-A aprobación docente rexístrase polo procedemento do centro; a publicación
-do repositorio non a acredita por si soa. A versión aplicable e as súas
-actualizacións comunícanse pola aula virtual, sen novas esixencias retroactivas.
-As datas, as asignacións e os prazos de entrega confírmanse na convocatoria,
-segundo o [calendario](calendario.md).
+A versión aplicable e as actualizacións comunícanse pola aula virtual,
+sen esixencias retroactivas. A aprobación segue o procedemento do centro.
+Publicar o repositorio non a acredita. A convocatoria confirma datas,
+asignacións e prazos segundo o [calendario](calendario.md).
 
 ## Onde consultar cada cuestión
 
@@ -29,7 +28,5 @@ segundo o [calendario](calendario.md).
 Para traballar no proxecto, consulta o [índice de documentación](../docs/README.md)
 e as [instrucións técnicas de `proyecto/`](../proyecto/README.md).
 
-A mesma rúbrica guía o desenvolvemento, a autoavaliación e a corrección.
-`tribunal/` contén só modelos en branco. Os rexistros cubertos e os informes
-individuais gárdanse nun espazo docente privado, fóra deste repositorio e
-da entrega do estudante.
+`tribunal/` contén modelos en branco. Valoracións e informes individuais
+gárdanse no espazo docente privado, fóra deste repositorio e da entrega.

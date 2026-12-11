@@ -2,8 +2,7 @@
 
 > **Instrucións · PDF de máximo dúas páxinas**
 >
-> Selecciona o esencial da documentación para que o tribunal entenda a entrega.
-> Non escribas unha memoria nova nin dupliques todos os apartados.
+> Selecciona o esencial para que o tribunal entenda a entrega.
 >
 > - ¿Que problema abordaches, para quen e con que obxectivo?
 > - ¿Que solución adoptaches, que traballo realizaches e que decisións de
@@ -12,18 +11,12 @@
 >   a necesidade inicial?
 > - ¿Que mellorarías a continuación e por que?
 >
-> Identifica o proxecto cun título ou código non persoal e referencia a
-> versión entregada do repositorio e as evidencias relevantes. A síntese
-> ten puntuación propia en **P1**, pola súa claridade e selección do esencial,
-> sen repetir a nota técnica. Queda fóra do máximo global de 3.000 palabras
-> da documentación e conserva o seu límite de dúas páxinas en PDF.
+> Identifica o proxecto cun título ou código non persoal, a versión entregada
+> e as evidencias. **P1** valora a claridade e a selección do esencial, sen
+> repetir a nota técnica. A síntese queda fóra do cómputo de 3.000 palabras.
 >
-> Antes de exportar, retira estas instrucións. Garda o resultado como
-> `sintese.pdf`, comproba as dúas páxinas, a lectura, as referencias e a
-> ausencia de datos persoais. Entrega impresa esa mesma versión: é o único
-> documento do proxecto que se pide en papel.
->
-> **Exemplo de acción:** revisa cada afirmación sobre resultados e localiza
-> a evidencia que a apoia; elimina ou matiza o que non poidas comprobar.
+> Retira as instrucións e exporta a `sintese.pdf`. Comproba o máximo de dúas
+> páxinas, a lexibilidade, as referencias e a ausencia de datos persoais.
+> Leva impresa esa mesma versión. É o único documento que se pide en papel.
 
 ## Síntese para a entrega

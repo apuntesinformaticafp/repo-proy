@@ -2,9 +2,8 @@
 
 > **Instrucións · Extensión orientativa: 350 palabras**
 >
-> Explica como se reparte o traballo entre as interfaces, a lóxica da
-> aplicación e o almacén de datos. Apoia a explicación con diagramas cando
-> axuden a entendela.
+> Explica o deseño e as súas decisións. Distingue o deseñado, o implementado
+> e o simulado.
 >
 > - ¿Que compoñentes ou capas hai e de que se encarga cada un?
 > - ¿Por onde entra unha operación, que lóxica a resolve e como volve o resultado?
@@ -13,12 +12,8 @@
 > - ¿Como evitas os erros de datos e os problemas de seguridade, uso ou
 >   accesibilidade que afectan ao teu alcance?
 >
-> Distingue o deseñado, o implementado e o simulado. Recomendamos **Mermaid**:
-> os diagramas son texto, poden revisarse no historial e visualízanse en
-> GitHub. Podes integralos no Markdown ou gardar a fonte en `diagramas/`;
-> non é unha ferramenta obrigatoria.
->
-> **Exemplo de acción:** escolle unha operación e representa en Mermaid o
-> percorrido desde a interface ata a lóxica, o almacén de datos e a resposta.
+> Un diagrama do percorrido interface → lóxica → datos → resposta pode axudar.
+> Recomendamos Mermaid, sen obrigatoriedade. Conserva a fonte no Markdown
+> ou en `diagramas/`.
 
 ## Desenvolvemento

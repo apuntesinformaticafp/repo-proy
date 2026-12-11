@@ -2,9 +2,8 @@
 
 > **Instrucións · Extensión orientativa: 250 palabras**
 >
-> Mostra como comprobas a solución e que resultados obtiveches. Podes combinar
-> tests automáticos, probas manuais e probas con persoas usuarias segundo
-> o alcance do proxecto.
+> Documenta as comprobacións e os resultados. Podes combinar probas automáticas,
+> manuais e con persoas usuarias segundo o alcance.
 >
 > - ¿Que vas comprobar e que resultado permitiría consideralo correcto?
 > - ¿Que versión, datos e pasos necesita outra persoa para repetir a proba?
@@ -13,16 +12,14 @@
 > - ¿Que funcionou, que fallou e que non comprobaches? ¿Que límites teñen
 >   os resultados?
 >
-> Define os procedementos e os rexistros e enlaza as probas e as evidencias;
-> non presentes resultados previstos como probas realizadas. Se hai un prego
-> ou condicións acordadas, explica como comprobas que se cumpren. Non necesitas
-> contratar unha persoa cliente real.
+> Enlaza probas e rexistros. Distingue resultados reais e previstos.
+> Se hai un prego ou condicións acordadas, explica como verificas o seu
+> cumprimento. Non se esixe unha persoa cliente real.
 >
-> Enlaza as instrucións de [execución](../proyecto/README.md). Resume tamén
-> o percorrido da demo: preparar a versión, executar, localizar os datos e
-> comprobar a persistencia.
+> Enlaza as [instrucións técnicas](../proyecto/README.md) e resume o percorrido
+> da demo: preparación, execución, almacén e persistencia.
 >
-> **Exemplo de acción:** crea un dato ficticio, pecha a aplicación, volve
-> abrila e comproba que segue dispoñible. Rexistra o esperado e o observado.
+> **Exemplo:** crea un dato ficticio e reinicia a aplicación. Rexistra se
+> continúa dispoñible, comparando o esperado co observado.
 
 ## Desenvolvemento

@@ -2,9 +2,8 @@
 
 **Rexistro individual · repo-proy**
 
-Usar coa [rúbrica](../rubrica.md) e o informe previo, sen criterios adicionais.
-Entregar a copia cuberta á persoa responsable do módulo para o arquivo
-dixital privado. O papel é só apoio temporal.
+Usar coa [rúbrica](../rubrica.md) e o informe previo. Entregar a copia cuberta
+á persoa responsable para o arquivo dixital privado. O papel é apoio temporal.
 
 Código de proxecto: __________ Data/franxa: __________
 
@@ -14,8 +13,7 @@ Rúbrica/informe previo de referencia: __________
 
 ## Escala
 
-Esta folla é para un dos tres membros puntuadores, T1, T2 ou T3.
-A persoa titora coordina e acompaña, pero non puntúa nin entra na media.
+Folla dun membro puntuador, T1, T2 ou T3. A titoría non puntúa.
 
 Sen evidencia: **0** · Insuficiente: **0,25** · Básico: **0,50** ·
 Adecuado: **0,75** · Avanzado: **1**.
@@ -39,7 +37,7 @@ como unha valoración independente máis.
 | D1 · Preparación da versión e demo do MVP       |      2 |             |        |                                 |
 
 Para R1–R6 pódese remitir á xustificación do informe previo, indicando
-expresamente que se refrenda; se se modifica, xustificar o cambio.
+expresamente que se refrenda. Se se modifica, xustificar o cambio.
 
 ## Observacións
 
@@ -49,8 +47,7 @@ expresamente que se refrenda; se se modifica, xustificar o cambio.
 - Incidencias e límites do comprobado: ______________________________
 - Melloras prioritarias: ___________________________________________
 
-Esta folla intégrase na consolidación; non fixa por si soa a nota oficial.
-Faise a media dos tres por indicador; non se redondean indicadores, medias
-nin subtotais. Só o total se redondea ao enteiro máis próximo, co medio
-punto cara arriba. Non incluír nomes, correos
-nin sinaturas na copia pública do modelo.
+Esta folla intégrase na consolidación. Non fixa por si soa a nota oficial.
+Faise a media dos tres por indicador, sen redondear medias nin subtotais.
+Só o total se redondea ao enteiro máis próximo, co medio punto cara arriba.
+Non incluír nomes, correos nin sinaturas na copia pública do modelo.

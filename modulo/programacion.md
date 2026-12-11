@@ -2,13 +2,12 @@
 
 **Curso 2026–2027 · repo-proy**
 
-Programación e anexo curricular do módulo. Os materiais públicos mantéñense
-en Markdown, sen datos persoais nin valoracións individuais.
+Programación e anexo curricular. Material público en Markdown, sen datos
+persoais nin valoracións individuais.
 
 ## Identificación
 
-Programación organizada segundo a estrutura do **modelo MD85PRO08 —
-Programación do módulo de proxecto**, cos seus nove apartados.
+Segue os nove apartados do **modelo MD85PRO08 — Programación do módulo de proxecto**.
 
 | Campo                    | Valor                                                               |
 | ------------------------ | ------------------------------------------------------------------- |
@@ -21,10 +20,9 @@ Programación do módulo de proxecto**, cos seus nove apartados.
 | Modalidade               | Distancia                                                           |
 | Módulo                   | MP0492 · Proxecto de desenvolvemento de aplicacións multiplataforma |
 | Plan                     | LOE en extinción                                                    |
-| Profesorado participante | Titoría e equipo docente; funcións no apartado 4                    |
+| Profesorado participante | Titoría e equipo docente. Funcións no apartado 4                    |
 
-A versión pública identifica responsabilidades, non persoas. As designacións
-nominais conservaranse nos rexistros institucionais restrinxidos que procedan.
+As designacións nominais consérvanse nos rexistros institucionais restrinxidos.
 
 ## Índice
 
@@ -44,9 +42,7 @@ nominais conservaranse nos rexistros institucionais restrinxidos que procedan.
 
 ## 1. Introdución e contextualización
 
-Esta programación corresponde ao módulo MP0492, Proxecto de desenvolvemento
-de aplicacións multiplataforma, do plan LOE en extinción, na oferta modular
-de persoas adultas a distancia. Non substitúe o seu currículo polo do novo
+MP0492 réxese polo currículo do plan LOE en extinción, non polo do novo
 Proxecto intermodular.
 
 O módulo ten **26 horas** de duración curricular. O alcance do proxecto
@@ -67,76 +63,57 @@ Marco normativo:
 
 ## 2. Especificacións sobre as características e alcance do traballo a realizar no desenvolvemento do módulo
 
-O proxecto parte dunha necesidade profesional real ou simulada. Desenvolve
-a análise do contexto, o deseño, a planificación, o seguimento, a validación
-e a comunicación dunha solución viable.
+O proxecto aborda unha necesidade profesional real ou simulada mediante
+análise, deseño, planificación, seguimento, validación e comunicación.
+Pode relacionarse coa FCT sen usar información empresarial confidencial.
+A titoría revisa problema, destinatarios, obxectivos, fases, recursos,
+exclusións, riscos e comprobacións.
 
-A temática pode relacionarse coa FCT sen depender de información confidencial
-da empresa. O alcance inicial revisarase coa titoría: problema, destinatarios,
-obxectivos, fases, recursos, exclusións, riscos e comprobacións.
+Espérase un MVP executable cun percorrido esencial e persistencia real de
+datos ficticios, explicando o almacén e o acceso. Non se esixe unha aplicación
+completa, un despregamento público nin un produto comercial.
 
-O produto esperado é un MVP executable cun percorrido funcional esencial e
-persistencia real de datos ficticios. Debe explicarse onde se almacenan os
-datos e como se accede a eles. Non se esixe unha aplicación completa, un
-despregamento público nin un produto listo para explotación comercial.
-
-O MVP e a defensa non son requisitos independentes para superar o módulo:
-a súa ausencia afecta as evidencias e os puntos correspondentes, non introduce
-un suspenso automático.
-
-A exposición está prevista para todo o alumnado e é parte esencial do
-proceso de avaliación segundo o anexo I, 1.11.2, do Decreto 105/2011.
-A ausencia de mínimos de puntuación non dispensa de presentar e defender
-o proxecto. As incidencias de participación tramítanse polo procedemento
-do centro, coa regra de cualificación do apartado 7 e sen engadir unha
-condición de suspenso automático.
+A exposición está prevista para todo o alumnado polo anexo I, 1.11.2,
+do Decreto 105/2011. A ausencia de mínimos de puntuación non dispensa de
+presentar e defender. A falta de MVP ou defensa afecta aos puntos
+correspondentes, sen suspenso automático. As incidencias tramítanse polo
+procedemento do centro e as regras do apartado 7.
 
 <a id="apartado-3"></a>
 
 ## 3. Resultados de aprendizaxe, criterios e instrumentos de avaliación
 
-O [anexo curricular](#anexo-curricular) forma parte desta programación:
-recolle os cinco RA, os 43 CA e a súa asignación aos indicadores da rúbrica.
-Programación, rúbrica e guía distribúense conxuntamente.
-
-A [rúbrica pública](rubrica.md) é a única referencia de valoración para
-alumnado e profesorado. Non haberá criterios, mínimos nin descontos ocultos.
+O [anexo](#anexo-curricular) recolle os cinco RA, os 43 CA e a súa asignación
+á [rúbrica pública](rubrica.md), única referencia de valoración. Programación,
+rúbrica e guía distribúense conxuntamente, sen criterios nin descontos ocultos.
 
 | Bloque       | Evidencia                                                                            | Puntos |
 | ------------ | ------------------------------------------------------------------------------------ | -----: |
 | Repositorio  | Fundamentación, deseño, recursos, planificación, seguimento e validación documentada |      6 |
-| Presentación | Síntese escrita, 0,5; exposición e respostas, 1,5                                    |      2 |
+| Presentación | Síntese escrita, 0,5. Exposición e respostas, 1,5                                    |      2 |
 | Demo         | Construción ou preparación da versión e demostración do MVP                          |      2 |
 
-A construción reproducible valórase documentalmente en R6 e compróbase na
-demo D1, sen duplicar puntos pola mesma documentación. Non crea un indicador
-adicional nin modifica o reparto.
+R6 valora a reproducibilidade documentada e D1 a execución, sen dobre cómputo.
+O informe previo pode apoiarse en ferramentas automatizadas validadas.
+O non comprobado revísase manualmente. A persoa responsable revisa a proposta
+e o tribunal refréndaa ou corríxea con xustificación. A automatización non
+decide a cualificación.
 
-A revisión do repositorio produce un informe previo apoiado en evidencias.
-Pode utilizar ferramentas automatizadas validadas como apoio; os aspectos
-non comprobados por esas ferramentas revísanse manualmente. A persoa
-responsable revisa o informe e o tribunal refréndao ou corríxeo con
-xustificación. A automatización non decide a cualificación.
-
-As valoracións rexístranse na [folla de consolidación](tribunal/hoja-consolidacion.md),
-cos mesmos indicadores, pesos e escala. O modelo é público; os rexistros
-cubertos son privados e quedan fóra do repositorio do estudante e do público.
-
-O [fluxo de traballo da guía](guia.md#fluxo-de-traballo) distingue seguimento continuo,
-informe previo do repositorio, sesión de presentación e informe final.
+A [guía](guia.md#fluxo-de-traballo) detalla o proceso. As follas do tribunal
+son modelos públicos e os rexistros cubertos son privados, fóra do
+repositorio público e da entrega do estudante.
 
 <a id="apartado-4"></a>
 
 ## 4. Relación de actividades a desenvolver polo alumnado, xunto coa coordinación e participación do profesorado
 
-- **Titoría:** revisar alcance e viabilidade; orientar o plan; coordinar
-  seguimento, revisión e presentación; revisar o informe previo e consolidar
-  as valoracións. Estará na presentación, pero non puntúa.
-- **Equipo docente/tribunal:** participar no seguimento; os tres membros
-  puntuadores contrastan o informe e valoran os nove indicadores. A media
-  inclúe exclusivamente as súas tres puntuacións por indicador.
-- **Alumnado:** desenvolver e documentar o seu proxecto, solicitar revisións,
-  xustificar decisións e presentar as evidencias individuais.
+- **Titoría:** orientar alcance e plan, coordinar seguimento e presentación,
+  revisar o informe previo e consolidar valoracións. Asiste á presentación,
+  pero non puntúa.
+- **Equipo docente/tribunal:** participar no seguimento. Os tres membros
+  puntuadores contrastan o informe e valoran os nove indicadores.
+- **Alumnado:** desenvolver e documentar, solicitar revisións, xustificar
+  decisións e presentar evidencias individuais.
 
 As revisións organízanse coa titoría e a composición do tribunal comunícase
 polas canles institucionais, sen incorporar identidades a esta versión pública.
@@ -148,12 +125,11 @@ aplicable pola disposición transitoria terceira. A persoa responsable do
 módulo asina as actas finais conforme á valoración do equipo docente
 (punto decimoquinto.9), aínda que non puntúe na media.
 
-O seguimento coa titoría ten catro revisións: **alcance; deseño e planificación;
-seguimento da execución; revisión final e MVP**. A guía concreta os
-[fitos e as etiquetas de versión](guia.md#fluxo-de-traballo), que non se moven
-nin sobrescriben. A [ficha de alcance](../docs/02-alcance.md) apoia a primeira.
-As revisións non xeran notas adicionais, non limitan as consultas breves e
-non introducen mínimos nin penalizacións pola súa cantidade.
+Hai catro revisións: **alcance, deseño e planificación, seguimento da execución
+e revisión final e MVP**. A guía concreta [fitos e etiquetas](guia.md#fluxo-de-traballo),
+que non se moven nin sobrescriben. A [ficha de alcance](../docs/02-alcance.md)
+apoia a primeira. Non xeran notas, mínimos ou penalizacións pola súa cantidade
+nin limitan as consultas breves.
 
 O traballo e a avaliación serán individuais. A colaboración e as achegas
 externas identificaranse. O uso de IA admite apoio con transparencia,
@@ -173,26 +149,20 @@ Son fases dun único proxecto, non entregas cualificables adicionais.
 | Validación e peche           | Construción da versión, probas, rexistros, resultados e límites   |
 | Comunicación                 | Síntese, exposición, preguntas e demo                             |
 
-As tarefas e preguntas orientadoras de cada apartado están nos arquivos
-`docs/01-contexto.md` a `docs/08-conclusions.md`. A [guía](guia.md)
-concreta preparación, construción e comprobación dunha versión. As revisións
-non crean notas adicionais ás da rúbrica.
+Os [apartados de documentación](../docs/README.md) orientan as tarefas.
+A [guía](guia.md) concreta a preparación e comprobación da versión.
+As rutas parten da raíz do repositorio.
 
-As rutas de traballo `docs/`, `proyecto/src/`, `proyecto/tests/`,
-`proyecto/datos/` e `proyecto/README.md` son relativas á raíz do repositorio,
-non á carpeta `modulo/`. O README raíz é o índice común das tres áreas.
-
-Non se premian funcionalidades accesorias, volume de código nin número de
-commits. Non se esixe inventar incidencias. Un cambio de alcance debe estar
-xustificado e non elimina por si mesmo criterios curriculares.
+Non se premian funcións accesorias, volume de código nin commits.
+Non se esixe inventar incidencias. Os cambios de alcance deben xustificarse
+e non eliminan por si mesmos criterios curriculares.
 
 <a id="apartado-6"></a>
 
 ## 6. Horarios previstos para as actividades de titoría e seguimento, canles de comunicación, prazos de entrega para a súa supervisión, formato de presentación e exposición final
 
-O seguimento combinará as actuacións presenciais previstas no marco aplicable
-e as canles institucionais autorizadas. As citas de seguimento acórdanse
-coa titoría e comunícanse pola aula virtual.
+O seguimento combina actuacións presenciais e canles institucionais autorizadas.
+As citas acórdanse coa titoría e comunícanse pola aula virtual.
 
 O desenvolvemento coordinarase coa FCT e a avaliación situarase ao seu remate,
 conforme ao marco transitorio aplicable. O seguimento intégrase na xornada
@@ -200,63 +170,47 @@ quincenal de recepción no centro, coa organización específica
 que corresponda ao alumnado con exención de FCT ou só con Proxecto pendente.
 Non se substitúe automaticamente o seguimento presencial por mensaxes.
 
-Utilízase a aula virtual para comunicacións e entrega da referencia á versión;
-correo institucional e videoconferencia como apoio; e repositorio privado
+Canles: aula virtual para comunicacións e entrega da referencia á versión,
+correo institucional e videoconferencia como apoio, e repositorio privado
 para documentos, código e revisións. As decisións de alcance e as indicacións
-relevantes quedarán por escrito.
+relevantes quedan por escrito.
 
 A copia do estudante será privada, con acceso para a titoría e o profesorado
 do tribunal que participe e o solicite. A versión entregada identificarase
 mediante a etiqueta `proy-entrega-v1`, resolta a un commit concreto.
 
-A documentación, os formatos e os límites establécense na [guía](guia.md):
-**2.000 palabras como referencia orientativa e 3.000 como máximo global**
-entre `proyecto/README.md` e os oito apartados de `docs/`, sen máximos por
-apartado nin memoria extensa adicional. A extensión distribúese segundo
-o proxecto; búscase seleccionar e editar a información útil, non xerar volume
-nin omitir xustificacións necesarias. O README raíz, o índice de `docs/` e
-os materiais comúns de `modulo/` non computan.
-A síntese de ata dúas páxinas en PDF estará no repositorio e será o único
-documento do proxecto que o alumnado entrega impreso.
+A [guía](guia.md#3-documentación-curta-e-visual) fixa formatos e cómputo:
+**2.000 palabras orientativas e 3.000 de máximo global** entre o README técnico
+e os oito apartados, con distribución libre. Os índices e `modulo/` non computan.
+A síntese, fóra dese cómputo, ten un máximo de dúas páxinas en PDF e é o único
+documento que o alumnado entrega impreso.
 
 Na demo construirase ou prepararase a aplicación desde a versión identificada
 e demostrarase o percorrido esencial e a persistencia. Os executables,
 dependencias descargadas e datos locais non se versionan.
 
-Antes da sesión, o tribunal terá a rúbrica e o informe previo do repositorio,
-coa proposta revisable de ata 6 puntos. Resérvanse os primeiros
-cinco minutos á lectura da síntese impresa entregada polo alumnado.
-Non computan no tempo de exposición.
-
-Cada docente utiliza a [folla individual do tribunal](tribunal/hoja-individual.md).
-As puntuacións consolídanse nunha folla de cálculo privada. O arquivo
-definitivo é dixital; o papel, se se utiliza durante a sesión, é só apoio
-temporal e non constitúe un arquivo permanente.
+Antes da sesión, o tribunal recibe a rúbrica e o informe previo, coa proposta
+revisable de ata 6 puntos. Cada docente usa a [folla individual](tribunal/hoja-individual.md).
+A consolidación e o arquivo son dixitais e privados. O papel é apoio temporal.
 
 ### Calendario e duración da sesión
 
-O [calendario](calendario.md) é a referencia común para datas e tempos.
-A presentación de decembro está prevista para o **xoves 17/12/2026**, con
-franxas de inicio ás **16:30, 17:30 e 18:30**, suxeitas á confirmación da
-convocatoria na aula virtual. Cada proxecto ten unha franxa asignada.
+O [calendario](calendario.md) detalla as franxas previstas para o 17/12/2026.
+Cada sesión reserva **5 minutos de lectura**, **ata 15 de exposición e demo
+conxuntas** e **ata 10 de preguntas**.
 
-En cada franxa resérvanse **5 minutos de lectura da síntese**, seguidos de
-**ata 15 minutos de exposición e demo conxuntamente** e **ata 10 minutos
-de preguntas**. A demo ten valoración propia, pero non tempo adicional
-fóra dos quince minutos.
-
-A convocatoria comunica a confirmación, a aula, a asignación individual e
-o prazo de entrega para supervisión. As datas das catro revisións acórdanse
-coa titoría e rexístranse. A recuperación e outras convocatorias réxense
-polos prazos comunicados na aula virtual; non se crea unha segunda defensa
-automática nin se dá por convocado un período de xuño.
+A convocatoria na aula virtual confirma data, horas, aula, asignación individual
+e prazo de entrega. As datas das catro revisións acórdanse e rexístranse coa
+titoría. A recuperación atéñese á convocatoria aplicable, sen segunda defensa
+automática nin convocatoria de xuño presumida.
 
 <a id="apartado-7"></a>
 
 ## 7. Mínimos esixibles para acadar unha avaliación positiva no módulo e criterios de cualificación
 
-Cada indicador recibe un nivel: sen evidencia, 0 %; insuficiente, 25 %;
-básico, 50 %; adecuado, 75 %; avanzado, 100 % do seu máximo.
+Cada indicador recibe un coeficiente sobre o seu máximo:
+**sen evidencia: 0 %**, **insuficiente: 25 %**, **básico: 50 %**,
+**adecuado: 75 %** ou **avanzado: 100 %**.
 
 Para cada indicador calcúlase a **media aritmética dos puntos outorgados
 polos tres membros do tribunal**, mantendo os seus máximos. A titoría e o
@@ -266,7 +220,7 @@ A suma das nove medias dá a puntuación interna S, sobre 10. Non se redondean
 indicadores, medias nin subtotais. Só o total se converte ao **enteiro máis
 próximo, co medio punto cara arriba**: para unha cualificación numérica entre
 1 e 10, `nota = max(1, floor(S + 0.5))`. Non se utiliza `ceil` nin redondeo
-bancario. Exemplos: 4,49 → 4; 4,50 → 5; 7,50 → 8.
+bancario. Exemplos: 4,49 → 4, 4,50 → 5 e 7,50 → 8.
 
 Supera o módulo quen obteña **nota oficial igual ou superior a 5**, sen
 mínimos independentes por bloque, indicador ou criterio.
@@ -276,24 +230,21 @@ non se introduce cero nin se substitúe pola valoración do tutor.
 Sen demo avaliable, D1 vale cero. Sen exposición e respostas, P2 vale cero.
 A síntese e o repositorio seguen avaliándose polas súas evidencias.
 
-As incidencias rexístranse indicando o sucedido, a versión afectada e as
-evidencias que se puideron comprobar. Valórase o acreditado sen descontos
-fixos adicionais nin ceros automáticos por un fallo técnico. Se é necesaria
-outra comprobación, organízase polo procedemento do centro e dentro dos
-prazos da convocatoria, sen garantir unha nova defensa automática.
+As incidencias rexistran o sucedido, a versión e as evidencias comprobadas.
+Un fallo técnico non implica cero automático nin descontos adicionais.
+Outra comprobación, se é necesaria, tramítase polo procedemento do centro
+e nos prazos da convocatoria, sen garantir unha nova defensa.
 
 Un exceso de extensión ou outra incidencia formal comunícase ao alumnado
 coa corrección necesaria e o prazo aplicable, conservando a referencia á
 entrega orixinal. A ausencia de papel non anula unha síntese en PDF avaliable.
 As dúbidas de autoría contrástanse mediante evidencias e aclaracións e
-tramítanse polo procedemento do centro; non se improvisan sancións.
+tramítanse polo procedemento do centro. Non se improvisan sancións.
 
-A recuperación céntrase nas evidencias e aspectos que precisen
-mellora sinalados no informe final. Identificaranse a nova versión e as
-comprobacións que se deban repetir, conservando o válido na medida permitida
-polo réxime aplicable. Non se crean convocatorias novas. Os prazos comunícanse
-pola aula virtual e as situacións administrativas sen cualificación numérica
-tramítanse conforme ao procedemento do centro.
+A recuperación atende as melloras do informe final, identifica a nova versión
+e as comprobacións que se repetirán e conserva o válido segundo o réxime
+aplicable. Os prazos comunícanse pola aula virtual, sen crear convocatorias.
+As situacións sen cualificación numérica tramítanse polo procedemento do centro.
 
 <a id="apartado-8"></a>
 
@@ -315,30 +266,24 @@ sen datos persoais, e servirán para mellorar futuras edicións.
 
 - Comeza por unha necesidade e un alcance viable, non polo número de funcións.
 - Usa a plantilla para crear unha copia privada e habilita os accesos docentes.
-- Mantén a documentación breve e visual, cos límites indicados; identifica
+- Mantén a documentación breve e visual, cos límites indicados. Identifica
   fontes e achegas externas e comproba o que entregas.
 - Prepara unha versión identificada que se poida construír ou arrancar
   seguindo `proyecto/README.md`, con datos ficticios e persistencia real.
 - Consulta a mesma rúbrica que usará o tribunal e autoavalía as evidencias.
-- Resume o esencial no PDF de ata dúas páxinas e entrega esa versión impresa;
-  non se esixe unha memoria extensa adicional.
-- Distingue implementado, simulado, previsto e non comprobado; comunica con
+- Resume o esencial no PDF de ata dúas páxinas e entrega esa versión impresa.
+  Non se esixe unha memoria extensa adicional.
+- Distingue implementado, simulado, previsto e non comprobado. Comunica con
   antelación os problemas e solicita revisión do alcance cando proceda.
 - Non publiques datos persoais, segredos nin documentación confidencial.
 
-Programación, rúbrica e guía constitúen unha versión pública común en Markdown
-no repositorio **repo-proy**. O calendario e a versión aplicable comunícanse
-tamén pola aula virtual. Segundo a indicación do centro, esta programación
-non se carga en PROENS.
+A edición ou commit identifica a versión dos materiais aplicada a cada entrega.
+O calendario, a versión e as actualizacións comunícanse pola aula virtual.
+Segundo a indicación do centro, a programación non se carga en PROENS.
+A versión aprobada arquívase en BoxAbalar.
 
-A versión de referencia identifícase mediante a edición ou commit dos
-materiais docentes. As actualizacións comunícanse na aula virtual e
-consérvase a referencia aplicada a cada entrega. O arquivo institucional
-da versión aprobada realízase en BoxAbalar.
-
-Só se publicarán materiais comúns sen datos persoais. Os repositorios de
-estudantes e os informes individuais permanecerán privados e non se
-incorporarán ao historial público.
+Só se publican materiais comúns sen datos persoais. Repositorios de estudantes
+e informes individuais permanecen privados.
 
 <a id="anexo-curricular"></a>
 

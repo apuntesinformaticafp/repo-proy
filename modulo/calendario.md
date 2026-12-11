@@ -6,13 +6,9 @@
 Franxas de inicio: **16:30, 17:30 e 18:30**, suxeitas á confirmación da
 convocatoria. Cada proxecto ten unha única franxa asignada.
 
-A **convocatoria na aula virtual** comunica a confirmación da data e das horas,
-a asignación individual, a aula e o prazo de entrega da versión
-`proy-entrega-v1`. As franxas deste documento non fixan un prazo de entrega
-nin substitúen a convocatoria individual.
-
-Non se publican nomes, códigos de alumnado nin asignacións persoais neste
-repositorio público.
+A **convocatoria na aula virtual** confirma data, horas, asignación individual,
+aula e prazo de entrega de `proy-entrega-v1`. As franxas non fixan ese prazo.
+Nomes, códigos de alumnado e asignacións quedan fóra do repositorio público.
 
 ## Tempos de cada presentación
 
@@ -31,31 +27,26 @@ puntuacións diferentes. A lectura inicial queda fóra dese tempo.
 | 17:30            | 17:30–17:35 | Ata 17:50         | Ata 18:00 |
 | 18:30            | 18:30–18:35 | Ata 18:50         | Ata 19:00 |
 
-Os finais da táboa indican máximos. O tempo restante entre franxas permite
-ao tribunal rexistrar e contrastar valoracións e preparar a seguinte sesión;
-non amplía o tempo de presentación do alumnado.
+Os finais indican máximos. O tempo restante resérvase para valoracións
+e preparación da seguinte sesión. Non amplía a presentación do alumnado.
 
 ## Seguimento e entregas
 
-As catro revisións formais —alcance, deseño e planificación, seguimento da
-execución e revisión final e MVP— prográmanse coa titoría segundo o progreso
-do proxecto e rexístranse no repositorio. As horas de presentación non
-son prazos de entrega das revisións.
+As [catro revisións](guia.md#81-seguimento-continuo) acórdanse coa titoría
+segundo o progreso e rexístranse no repositorio. As horas de presentación
+non son prazos de revisión.
 
-A entrega ao tribunal identifica unha versión estable e a síntese en PDF.
-Debe realizarse no prazo comunicado na convocatoria para permitir a
-elaboración e distribución do informe previo do repositorio.
+A entrega identifica unha versión estable e a síntese en PDF, no prazo
+da convocatoria para permitir preparar e distribuír o informe previo.
 
-O alumnado trae á sesión a mesma síntese impresa. A convocatoria indica
-o número de copias que necesita o tribunal; non se imprime unha memoria
-nin o informe docente.
+O alumnado trae a mesma síntese impresa, coas copias indicadas na convocatoria.
+Non se imprime unha memoria nin o informe docente.
 
 ## Recuperación e outras convocatorias
 
-As melloras e comprobacións de recuperación son as indicadas no informe
-final e realízanse nos prazos da convocatoria aplicable, comunicados pola
-aula virtual. Esta programación non crea unha segunda defensa automática
-nin dá por convocado un período de xuño.
+As melloras do informe final revísanse nos prazos da convocatoria aplicable,
+comunicados pola aula virtual. Non se crea unha segunda defensa automática
+nin se dá por convocado xuño.
 
 Calquera cambio de convocatoria comunícase pola aula virtual. As modificacións
 de calendario non introducen requisitos novos nin cambios retroactivos
