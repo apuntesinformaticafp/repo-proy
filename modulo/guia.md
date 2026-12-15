@@ -172,9 +172,10 @@ automaticamente.
 
 ### 8.3. Sesión de presentación
 
-O [calendario](calendario.md) detalla a sesión. A convocatoria na aula virtual
-confirma data, horas, asignación individual, aula, prazo de entrega e copias
-da síntese. Os datos persoais quedan fóra do calendario público.
+O [calendario](calendario.md) detalla a organización común. A titoría comunica
+data, hora, lugar ou modalidade, prazo de entrega e copias da síntese nun
+issue dedicado á presentación no repositorio privado de cada estudante.
+Os datos persoais quedan fóra do calendario público.
 
 O tribunal le a síntese e observa a exposición, a demo e as respostas.
 Cada membro utiliza a [folla individual](tribunal/hoja-individual.md) para

@@ -1,14 +1,18 @@
 # Calendario e organización das presentacións — 2026–2027
 
-## Convocatoria de decembro
+## Comunicación da presentación
 
-**Data prevista: xoves 17 de decembro de 2026.**
-Franxas de inicio: **16:30, 17:30 e 18:30**, suxeitas á confirmación da
-convocatoria. Cada proxecto ten unha única franxa asignada.
+A titoría comunicará directamente a cada estudante a data, a hora e o lugar
+ou modalidade da súa presentación mediante un **issue específico no seu
+repositorio privado**, dedicado á presentación do proxecto.
 
-A **convocatoria na aula virtual** confirma data, horas, asignación individual,
-aula e prazo de entrega de `proy-entrega-v1`. As franxas non fixan ese prazo.
-Nomes, códigos de alumnado e asignacións quedan fóra do repositorio público.
+Nese issue indicaranse tamén o prazo de entrega de `proy-entrega-v1` e as
+copias da síntese que debe levar. A hora de presentación non fixa por si soa
+o prazo de entrega. Os cambios comunicaranse no mesmo issue.
+
+Este calendario público recolle a organización común, sen datas, horas nin
+asignacións individuais. O issue é privado porque pertence ao repositorio
+privado; non se publicarán aquí os seus enlaces nin os datos do alumnado.
 
 ## Tempos de cada presentación
 
@@ -21,13 +25,8 @@ Nomes, códigos de alumnado e asignacións quedan fóra do repositorio público.
 A exposición e a demo comparten os quince minutos, aínda que teñan
 puntuacións diferentes. A lectura inicial queda fóra dese tempo.
 
-| Inicio da franxa | Lectura     | Exposición e demo | Preguntas |
-| ---------------- | ----------- | ----------------- | --------- |
-| 16:30            | 16:30–16:35 | Ata 16:50         | Ata 17:00 |
-| 17:30            | 17:30–17:35 | Ata 17:50         | Ata 18:00 |
-| 18:30            | 18:30–18:35 | Ata 18:50         | Ata 19:00 |
-
-Os finais indican máximos. O tempo restante resérvase para valoracións
+As duracións indicadas son máximas, agás os cinco minutos iniciais de lectura.
+O tempo entre presentacións resérvase para valoracións
 e preparación da seguinte sesión. Non amplía a presentación do alumnado.
 
 ## Seguimento e entregas
@@ -37,9 +36,10 @@ segundo o progreso e rexístranse no repositorio. As horas de presentación
 non son prazos de revisión.
 
 A entrega identifica unha versión estable e a síntese en PDF, no prazo
-da convocatoria para permitir preparar e distribuír o informe previo.
+comunicado no issue da presentación para permitir preparar e distribuír o
+informe previo.
 
-O alumnado trae a mesma síntese impresa, coas copias indicadas na convocatoria.
+O alumnado trae a mesma síntese impresa, coas copias indicadas nese issue.
 Non se imprime unha memoria nin o informe docente.
 
 ## Recuperación e outras convocatorias
@@ -48,6 +48,7 @@ As melloras do informe final revísanse nos prazos da convocatoria aplicable,
 comunicados pola aula virtual. Non se crea unha segunda defensa automática
 nin se dá por convocado xuño.
 
-Calquera cambio de convocatoria comunícase pola aula virtual. As modificacións
-de calendario non introducen requisitos novos nin cambios retroactivos
-na rúbrica.
+Os cambios de data, hora ou organización da presentación comunícanse no seu
+issue. Esta comunicación individual non crea convocatorias novas nin cambia
+o réxime de recuperación. As modificacións de calendario non introducen
+requisitos novos nin cambios retroactivos na rúbrica.

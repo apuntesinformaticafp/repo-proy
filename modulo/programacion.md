@@ -195,12 +195,13 @@ A consolidación e o arquivo son dixitais e privados. O papel é apoio temporal.
 
 ### Calendario e duración da sesión
 
-O [calendario](calendario.md) detalla as franxas previstas para o 17/12/2026.
+O [calendario](calendario.md) detalla a organización común das presentacións.
 Cada sesión reserva **5 minutos de lectura**, **ata 15 de exposición e demo
 conxuntas** e **ata 10 de preguntas**.
 
-A convocatoria na aula virtual confirma data, horas, aula, asignación individual
-e prazo de entrega. As datas das catro revisións acórdanse e rexístranse coa
+A titoría comunica data, hora, lugar ou modalidade e prazo de entrega nun
+issue dedicado á presentación no repositorio privado de cada estudante.
+As datas das catro revisións acórdanse e rexístranse coa
 titoría. A recuperación atéñese á convocatoria aplicable, sen segunda defensa
 automática nin convocatoria de xuño presumida.
 
