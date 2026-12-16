@@ -164,7 +164,90 @@ A entrega ao tribunal usa `proy-entrega-v1` e a recuperación, cando proceda,
    evidencias e límites. A automatización é un apoio revisable segundo a
    [rúbrica](rubrica.md#5-aplicación-común-e-revisión-automatizada).
 3. A titoría revisa o informe, incluído o non comprobado polas ferramentas.
-4. O tribunal recibe a rúbrica, o informe e as follas de valoración en branco.
+4. O tribunal recibe a rúbrica, os dous informes e as dúas follas individuais.
+
+O informe é unha **proposta da titoría**, elaborada con apoio de IA cando
+proceda e revisada e editada pola persoa titora. Identifica etiqueta, commit,
+edición da rúbrica, evidencias e límites. Se o alumnado presenta outra versión,
+cómpre contrastar os cambios antes de trasladar a proposta ao tribunal.
+
+<a id="carpeta-de-presentacion"></a>
+
+#### Carpeta de presentación: catro PDF dunha mesma entrega
+
+Fixa o estudante, o proxecto, a etiqueta comunicada e o **commit da entrega**
+ao que resolve. Identifica a mesma etiqueta e o mesmo commit nos dous informes
+e nos campos de entrega das dúas follas individuais. Comproba que os modelos corresponden á
+edición da rúbrica comunicada para esa entrega.
+
+Prepara no `inbox/` privado **un único cartafol por estudante, proxecto e
+versión**, sen subcartafoles. Nel quedan só estes catro PDF para o tribunal:
+
+| PDF                        | Modelo público                                              | De onde sae o contido                                                                                                                                                          |
+| -------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `informe-correccion.pdf`   | [Informe de corrección](tribunal/propuesta-tutoria.md)      | Exporta `docs/propuesta-tutoria.md` da devolución aprobada e enviada para esa entrega. O commit da devolución pode ser distinto do commit da entrega que identifica o informe. |
+| `informe-proyecto.pdf`     | [Informe de proxecto](tribunal/informe-proyecto.md)         | Explica o proxecto con exemplos da versión fixada, sen cualificacións.                                                                                                         |
+| `propuesta_nota_doc_A.pdf` | [Proposta de nota documental](tribunal/propuesta-nota.md)   | Substitúe `A` polo nome do estudante. Traslada do informe aprobado os seis valores R1–R6 e o total sobre 6; deixa libre a columna do tribunal.                                 |
+| `presentacion-demo.pdf`    | [Folla de presentación e demo](tribunal/hoja-individual.md) | Identifica o proxecto e a sesión. Deixa en branco os códigos e as observacións para cada membro.                                                                               |
+
+Antes de dar o cartafol por listo, abre os catro PDF: contrasta a etiqueta e
+o commit, comproba a paxinación e as casillas, e verifica que a proposta de
+nota coincide co informe de corrección fila por fila. Se falta a devolución
+aprobada desa versión, queda pendente: non uses a dunha entrega anterior.
+Se cambia a entrega, revisa as evidencias afectadas e prepara os catro PDF
+nun cartafol novo, sen sobrescribir o anterior. O cartafol queda para
+revisión docente; o envío por correo é un paso posterior.
+
+**Primeiro, devolución de cada entrega.** Usar o [modelo de informe de corrección](tribunal/propuesta-tutoria.md)
+como guía e adaptar a redacción ao proxecto e ao idioma do alumno. Unha vez revisada a nova versión,
+actualizar `docs/propuesta-tutoria.md` no repositorio privado do alumno. Usar
+sempre ese nome e un novo commit para que Git conserve as diferenzas. Identificar
+no informe a etiqueta e o commit da entrega revisada, a data e a proposta R1–R6.
+O alumno recibe a devolución en Markdown.
+
+**Despois, dous informes de lectura para o tribunal**, da versión que se vai avaliar:
+
+- **Informe de corrección (ata seis páxinas).** Revisar e aprobar o texto en
+  Markdown. Xerar o PDF só ao preparar o envío ao tribunal, a partir do commit
+  da devolución enviada ao alumno. Comprobar a paxinación ao exportar.
+  Organizar o informe por indicador R1–R6: nivel, puntos, evidencia e motivo.
+  Unha páxina por indicador é unha referencia para a exportación.
+  Indicar «Propoño este nivel porque…» coa evidencia da entrega. Cando non se
+  alcanza o máximo, concretar que aspecto do descriptor seguinte queda sen
+  acreditar. Separar as suxestións profesionais que non afectan á nota. Pechar a última
+  páxina coa proposta total da titoría sobre 6.
+- **[Informe de proxecto para o tribunal](tribunal/informe-proyecto.md) (seis páxinas, unha por R1–R6).**
+  Redactar para quen non abra o repositorio. En cada páxina, explicar o aspecto
+  do proxecto cun exemplo da versión revisada e incluír o detalle técnico
+  necesario para entendelo. Distinguir resultados documentados de comprobacións
+  propias. As referencias ás fontes son opcionais para o lector. A síntese do
+  alumno e o informe de corrección coas notas son documentos separados.
+  Revisar en Markdown e exportar o PDF ao final.
+  Pechar coa invitación a consultar as evidencias ou solicitar acceso.
+
+**Á parte, dúas follas individuais por membro:**
+
+- **[Confirmación ou revisión da proposta documental](tribunal/propuesta-nota.md).** Entregar unha copia por
+  membro coa proposta da titoría cuberta por indicador R1–R6 e o total sobre 6.
+  A segunda columna e a xustificación final quedan para o membro do tribunal.
+  Para o tribunal, a titoría cobre o modelo Markdown e
+  exporta `propuesta_nota_doc_A.pdf`, substituíndo `A` polo nome do alumno.
+  Este PDF individual gárdase no `inbox/` privado do curso, no cartafol da
+  versión revisada, para que a titoría o envíe ao tribunal.
+  Se cambia a entrega antes da sesión, revisar os indicadores afectados,
+  identificar a nova etiqueta, commit e data e conservar a revisión anterior.
+- **[Avaliación da presentación e da demo](tribunal/hoja-individual.md).**
+  Entregar unha copia en branco por membro para P1, P2 e D1. Acompañar os
+  catro documentos coa síntese da mesma versión e a rúbrica aplicable pola
+  canle privada acordada.
+- Ofrecer acceso ao repositorio privado a quen queira consultalo. O usuario
+  de GitHub comunícase pola canle privada. A persoa propietaria ou con permisos
+  de administración xestiona a invitación.
+- Se un membro non utiliza GitHub, a titoría pode mostrar as evidencias ou
+  facilitar unha copia privada da versión fixada. A proposta non substitúe
+  as evidencias. Cada membro debe poder revisar o que precise para valorar.
+- Indicar que cada membro refrenda ou modifica razoadamente R1–R6 e observa
+  P1, P2 e D1 na sesión. A titoría coordina, pero non engade unha puntuación.
 
 O informe previo non é a nota final nin anticipa exposición ou demo.
 Os informes e correspondencias de códigos son privados e non se envían
@@ -178,8 +261,8 @@ issue dedicado á presentación no repositorio privado de cada estudante.
 Os datos persoais quedan fóra do calendario público.
 
 O tribunal le a síntese e observa a exposición, a demo e as respostas.
-Cada membro utiliza a [folla individual](tribunal/hoja-individual.md) para
-refrendar ou corrixir razoadamente R1–R6 e valorar P1, P2 e D1.
+Cada membro rexistra R1–R6 na [proposta de nota](tribunal/propuesta-nota.md)
+e P1, P2 e D1 na [folla de sesión](tribunal/hoja-individual.md).
 
 ### 8.4. Consolidación e arquivo
 

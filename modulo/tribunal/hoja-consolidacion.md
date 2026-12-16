@@ -3,7 +3,7 @@
 **Rexistro consolidado · repo-proy · Curso 2026–2027**
 
 Completar unha copia coa [rúbrica](../rubrica.md) e as
-[follas individuais](hoja-individual.md). Conservar orixinais e correccións
+[follas documentais](propuesta-nota.md) e de [presentación e demo](hoja-individual.md). Conservar orixinais e correccións
 xustificadas e consolidar os puntos na folla de cálculo privada.
 
 Esta folla non engade outra valoración. O arquivo é dixital e privado,
@@ -64,17 +64,17 @@ Trasladar os puntos de **T1, T2 e T3**, referenciando nivel, descriptor e
 evidencia. Xustificar as diferenzas coa proposta automatizada.
 **Nin a titoría nin a proposta engaden unha cuarta puntuación.**
 
-| Indicador                                         | Máximo | Puntos T1 | Puntos T2 | Puntos T3 | Media | Evidencia / referencias ás follas e correccións |
-| ------------------------------------------------- | -----: | --------- | --------- | --------- | ----- | ----------------------------------------------- |
-| R1 · Contexto, necesidade e alcance               |      1 |           |           |           |       |                                                 |
-| R2 · Deseño técnico e datos                       |      1 |           |           |           |       |                                                 |
-| R3 · Recursos, custos e condicionantes            |      1 |           |           |           |       |                                                 |
-| R4 · Planificación, execución e riscos            |      1 |           |           |           |       |                                                 |
-| R5 · Seguimento, decisións e cambios              |      1 |           |           |           |       |                                                 |
-| R6 · Validación documentada e reproducibilidade   |      1 |           |           |           |       |                                                 |
-| P1 · Síntese escrita                              |    0,5 |           |           |           |       |                                                 |
-| P2 · Exposición e respostas                       |    1,5 |           |           |           |       |                                                 |
-| D1 · Preparación da versión e demostración do MVP |      2 |           |           |           |       |                                                 |
+| Indicador                                       | Máximo | Puntos T1 | Puntos T2 | Puntos T3 | Media | Evidencia / referencias ás follas e correccións |
+| ----------------------------------------------- | -----: | --------- | --------- | --------- | ----- | ----------------------------------------------- |
+| R1 · Contexto, necesidade e alcance             |      1 |           |           |           |       |                                                 |
+| R2 · Deseño técnico e datos                     |      1 |           |           |           |       |                                                 |
+| R3 · Recursos, custos e condicionantes          |      1 |           |           |           |       |                                                 |
+| R4 · Planificación, execución e riscos          |      1 |           |           |           |       |                                                 |
+| R5 · Seguimento, decisións e cambios            |      1 |           |           |           |       |                                                 |
+| R6 · Validación documentada e reproducibilidade |      1 |           |           |           |       |                                                 |
+| P1 · Síntese escrita                            |    0,5 |           |           |           |       |                                                 |
+| P2 · Exposición e respostas                     |    1,5 |           |           |           |       |                                                 |
+| D1 · Demo do alumno e proba de usuario          |      2 |           |           |           |       |                                                 |
 
 `media_i = (puntos_T1_i + puntos_T2_i + puntos_T3_i) / 3`.
 Non axustar a media a un nivel nin redondeala. Conservar niveis e coeficientes
@@ -87,7 +87,7 @@ sen substituílas por cero nin pola valoración do tutor ou da ferramenta.
 | --------------------------------------------- | -----: | ------------------------ |
 | Repositorio: suma R1–R6                       |      6 |                          |
 | Presentación: P1 + P2                         |      2 |                          |
-| Demo: D1                                      |      2 |                          |
+| Demo e proba de usuario: D1                   |      2 |                          |
 | **Puntuación interna total**                  | **10** |                          |
 | Cualificación oficial enteira                 |        | `max(1, floor(S + 0.5))` |
 | Resultado: nota oficial igual ou superior a 5 |        |                          |
@@ -101,29 +101,28 @@ O aprobado compróbase sobre a nota oficial, non esixindo 5 antes de redondear.
 
 Rexistrar evidencias para os indicadores, sen subpuntos nin penalizacións novas.
 
-| Actuación observada                                         | Evidencia e observación |
-| ----------------------------------------------------------- | ----------------------- |
-| Síntese: versión, extensión e correspondencia documental    |                         |
-| Exposición: explicación e comprensión das decisións         |                         |
-| Preguntas formuladas e fundamento das respostas             |                         |
-| Demo: versión concreta e relación co código entregado       |                         |
-| Construción, preparación e arranque. Pasos preparados antes |                         |
-| Percorrido funcional esencial                               |                         |
-| Almacén real e persistencia con datos ficticios             |                         |
-| Comprobación de erro, límite ou variación, cando se mostre  |                         |
-| Partes simuladas, limitacións e resultados non comprobados  |                         |
-| Incidencias e comprobacións que si se puideron realizar     |                         |
+| Actuación observada                                        | Evidencia e observación |
+| ---------------------------------------------------------- | ----------------------- |
+| Síntese: versión, extensión e correspondencia documental   |                         |
+| Exposición: explicación e comprensión das decisións        |                         |
+| Preguntas formuladas e fundamento das respostas            |                         |
+| Demo do alumno: versión, preparación e arranque            |                         |
+| Demo do alumno: percorrido principal e resultado           |                         |
+| Proba de usuario: obxectivo/tarefa e autonomía observada   |                         |
+| Proba de usuario: comprensión do resultado                 |                         |
+| Partes simuladas, limitacións e resultados non comprobados |                         |
+| Incidencias e comprobacións que si se puideron realizar    |                         |
 
-Describir as incidencias antes de asignar o nivel, sen cero ou segunda
-oportunidade automáticos nin descontos fixos. Rexistrar por separado
-a ausencia de demo e de exposición.
+Describir as incidencias antes de puntuar, sen cero ou segunda oportunidade
+automáticos nin descontos fixos. Rexistrar por separado a ausencia de demo,
+de proba de usuario e de exposición.
 
 ## 6. Comprobación de cobertura dos criterios
 
 Anotar **evidencia e cobertura**: acreditado, parcial, sen evidencia ou pendente.
 Non son notas nin mínimos adicionais. Os literais están no
-[anexo curricular](../programacion.md#anexo-curricular). D1 recolle a execución,
-sen volver puntuar os documentos.
+[anexo curricular](../programacion.md#anexo-curricular). D1 recolle a execución
+e a proba práctica con usuarios, sen volver puntuar os documentos.
 
 | CA     | Indicador principal | Evidencia / grao de cobertura / carencia relevante |
 | ------ | ------------------- | -------------------------------------------------- |

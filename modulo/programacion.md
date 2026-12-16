@@ -190,7 +190,7 @@ e demostrarase o percorrido esencial e a persistencia. Os executables,
 dependencias descargadas e datos locais non se versionan.
 
 Antes da sesión, o tribunal recibe a rúbrica e o informe previo, coa proposta
-revisable de ata 6 puntos. Cada docente usa a [folla individual](tribunal/hoja-individual.md).
+revisable de ata 6 puntos. Cada docente usa as follas de [nota documental](tribunal/propuesta-nota.md) e de [presentación e demo](tribunal/hoja-individual.md).
 A consolidación e o arquivo son dixitais e privados. O papel é apoio temporal.
 
 ### Calendario e duración da sesión
@@ -209,9 +209,16 @@ automática nin convocatoria de xuño presumida.
 
 ## 7. Mínimos esixibles para acadar unha avaliación positiva no módulo e criterios de cualificación
 
-Cada indicador recibe un coeficiente sobre o seu máximo:
+R1–R6 reciben un coeficiente sobre o seu máximo:
 **sen evidencia: 0 %**, **insuficiente: 25 %**, **básico: 50 %**,
 **adecuado: 75 %** ou **avanzado: 100 %**.
+
+En P1, P2 e D1 cada membro puntúa por separado os subcriterios da matriz
+con códigos **0, 1, 2 ou 3** (0 = sen evidencia ou moi deficiente; 1 = básico;
+2 = adecuado; 3 = avanzado). Todos os subcriterios do mesmo indicador pesan
+igual: `puntos = máximo × suma dos códigos / (3 × número de subcriterios)`.
+Os códigos 0, 1, 2 e 3 corresponden, respectivamente, a 0, ⅓, ⅔ e 1
+do máximo do subcriterio. No cálculo úsanse as fraccións exactas.
 
 Para cada indicador calcúlase a **media aritmética dos puntos outorgados
 polos tres membros do tribunal**, mantendo os seus máximos. A titoría e o
@@ -228,8 +235,10 @@ mínimos independentes por bloque, indicador ou criterio.
 Se falta unha das tres valoracións, queda pendente ata resolver a incidencia:
 non se introduce cero nin se substitúe pola valoración do tutor.
 
-Sen demo avaliable, D1 vale cero. Sen exposición e respostas, P2 vale cero.
-A síntese e o repositorio seguen avaliándose polas súas evidencias.
+Sen demo avaliable, non se puntúa a metade de D1 correspondente á demo do
+alumno. A proba de usuario valórase coa evidencia que se poida obter. Sen
+exposición e respostas, P2 vale cero. A síntese e o repositorio seguen
+avaliándose polas súas evidencias.
 
 As incidencias rexistran o sucedido, a versión e as evidencias comprobadas.
 Un fallo técnico non implica cero automático nin descontos adicionais.
@@ -367,6 +376,9 @@ O marco transitorio e o alcance desta programación explícanse no apartado 1.
 | CA5.1–CA5.8                     | P1        |
 | CA5.9–CA5.10                    | P2        |
 
-D1 comproba a execución práctica do produto e os procedementos, non volve
-puntuar o texto do deseño ou da validación. Non se presentan os puntos da demo
-como unha prescrición do currículo nin se declara obrigatorio aprobar cada CA.
+D1 é un desglose práctico propio da avaliación do produto, non un criterio
+curricular novo. A demo do alumno complementa a comprobación de calidade
+(CA2.9, CA4.1–CA4.2); a proba dunha persoa do tribunal dá evidencia
+complementaria sobre participación de persoas usuarias (CA4.6). Non volve
+puntuar os documentos de deseño ou validación nin se declara obrigatorio
+aprobar cada CA.

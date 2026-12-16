@@ -6,7 +6,8 @@
 na [guía](guia.md) e os criterios oficiais, no
 [anexo da programación](programacion.md#anexo-curricular).
 
-As follas [individual](tribunal/hoja-individual.md) e
+As follas de [nota documental](tribunal/propuesta-nota.md),
+[presentación e demo](tribunal/hoja-individual.md) e
 [de consolidación](tribunal/hoja-consolidacion.md) rexistran a valoración.
 A [guía](guia.md#fluxo-de-traballo) explica o proceso. As rutas de evidencias
 parten da raíz do repositorio.
@@ -25,10 +26,11 @@ Consulta rápida. En caso de dúbida, aplícanse as seccións 1 a 5.
 | R6        | Validación documentada e reproducibilidade da versión                         |      1 |
 | P1        | Síntese escrita de dúas páxinas                                               |    0,5 |
 | P2        | Exposición e respostas                                                        |    1,5 |
-| D1        | Preparación da versión e demostración do MVP                                  |      2 |
+| D1        | Demo do alumno e proba de usuario                                             |      2 |
 
-Cada indicador recibe un nivel da escala seguinte. Puntúan tres membros
-do tribunal e faise a media. Apróbase cunha **nota oficial de 5 ou máis,
+R1–R6 puntúanse coa escala de niveis seguinte. P1, P2 e D1 puntúanse cos
+subcriterios equivalentes das súas matrices. Puntúan tres membros do tribunal
+e faise a media por indicador. Apróbase cunha **nota oficial de 5 ou máis,
 tras o redondeo establecido**, sen mínimos por bloque.
 
 ## 1. Estrutura e escala
@@ -37,7 +39,7 @@ tras o redondeo establecido**, sen mínimos por bloque.
 | ------------ | ------------------------------------------------- | -----: |
 | Repositorio  | R1–R6: un punto cada un                           |      6 |
 | Presentación | P1: síntese, 0,5. P2: exposición e respostas, 1,5 |      2 |
-| Demo         | D1: construción/preparación e demostración do MVP |      2 |
+| Demo         | D1: demo do alumno e proba de usuario             |      2 |
 | **Total**    |                                                   | **10** |
 
 | Nivel                   | Coeficiente |
@@ -48,7 +50,15 @@ tras o redondeo establecido**, sen mínimos por bloque.
 | Adecuado                |        0,75 |
 | Avanzado                |           1 |
 
-**Puntos = máximo do indicador × coeficiente do nivel.**
+Para R1–R6: **puntos = máximo do indicador × coeficiente do nivel**.
+
+Para P1, P2 e D1, cada membro asigna a cada subcriterio un código: **0**
+(sen evidencia ou moi deficiente), **1** (básico), **2** (adecuado) ou **3**
+(avanzado). Os subcriterios dun mesmo indicador pesan igual:
+`puntos = máximo do indicador × suma dos códigos / (3 × número de subcriterios)`.
+Un código 1 representa un terzo do máximo do subcriterio e un código 2, dous
+terzos. As filas non se agrupan nunha segunda nota nin se promedian entre si.
+Non redondear os puntos parciais.
 
 Puntúan **tres membros do tribunal**. A titoría coordina, pero non puntúa.
 A proposta automatizada tampouco entra na media.
@@ -168,64 +178,86 @@ realizadas. O despregamento, se o hai, pode ser local ou remoto.
 **Evidencias:** `docs/sintese.pdf`, máximo dúas páxinas, e a mesma copia impresa.
 **CA principais:** CA5.1–CA5.8.
 
-| Nivel        | Descriptor                                                                                                                                              |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Insuficiente | A síntese é confusa, omite aspectos esenciais ou contradí as evidencias do repositorio.                                                                 |
-| Básico       | Resume obxectivos, necesidade, solución, decisións do proceso, resultados e conclusións de forma comprensible, con referencia á versión do repositorio. |
-| Adecuado     | Selecciona o esencial en dúas páxinas, explica as decisións de planificación e control e relaciona resultados, límites e melloras coas evidencias.      |
-| Avanzado     | Sintetiza criticamente: distingue feitos, supostos e pendentes e fundamenta conclusións e melloras sen repetir a documentación.                         |
-
-Puntúase a síntese comunicativa, sen repetir a nota técnica.
+Puntúase a síntese comunicativa dos elementos indicados na matriz, sen repetir
+a nota técnica. Os tres subcriterios teñen o mesmo peso.
 A falta de papel non implica cero se hai PDF avaliable. A lectura previa
 e as copias réxense polo [calendario](calendario.md).
+
+#### Matriz de observación da síntese
+
+| Subcriterio                     | Básico (1)                                                   | Adecuado (2)                                                             | Avanzado (3)                                                                        |
+| ------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
+| Problema, obxectivos e solución | Identifica a quen se dirixe, a necesidade e a solución.      | Explica o obxectivo e como a solución responde á necesidade.             | Indica como detectou a necesidade e delimita que parte resolve.                     |
+| Proceso e decisións             | Resume as actividades principais e identifica unha decisión. | Explica por que tomou unha decisión de planificación ou seguimento.      | Usa unha evidencia do seguimento para xustificar por que mantivo ou cambiou o plan. |
+| Resultados e balance            | Describe un resultado e extrae unha conclusión.              | Relaciona o resultado coa necesidade e sinala un límite ou unha mellora. | Distingue o comprobado do suposto e xustifica a mellora que priorizaría.            |
+
+P1 valora o PDF. Os apoios que se mostran durante a exposición valóranse en P2.
 
 ### P2. Exposición e respostas — 1,5 puntos
 
 **Evidencias:** exposición individual con apoios informáticos e respostas.
 **CA principais:** CA5.9–CA5.10.
 
-| Nivel        | Descriptor                                                                                                                        |
-| ------------ | --------------------------------------------------------------------------------------------------------------------------------- |
-| Insuficiente | Non explica decisións esenciais ou as respostas revelan carencias importantes de comprensión do traballo.                         |
-| Básico       | Explica con orde a necesidade, solución e resultados e responde suficientemente ás aclaracións, con apoios axeitados.             |
-| Adecuado     | Xustifica decisións relevantes, distingue realizado e previsto e responde con fundamento sobre proceso, resultados e límites.     |
-| Avanzado     | Razoa sobre alternativas e consecuencias ante escenarios novos, recoñece límites e mantén unha explicación clara e proporcionada. |
+Os tres subcriterios da matriz teñen o mesmo peso. Os nervios ou necesitar
+aclaración dunha pregunta non implican por si sós unha puntuación baixa.
+Sen exposición avaliable, cero en P2. P1 e os demais bloques mantéñense.
 
-Os nervios ou necesitar aclaración dunha pregunta non implican insuficiencia.
-Sen exposición e respostas, cero en P2. P1 e os demais bloques mantéñense.
+#### Matriz de observación da exposición e das respostas
+
+| Subcriterio                                 | Básico                                                           | Adecuado                                                                     | Avanzado                                                                                 |
+| ------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Organización, ritmo e peche                 | Presenta a idea principal cunha orde comprensible.               | Enlaza exposición e demo e chega á conclusión dentro do tempo.               | Selecciona os detalles que explican o resultado clave e retómao no peche.                |
+| Recursos visuais e ferramentas informáticas | Emprega un apoio informático e o esencial lese desde o tribunal. | Sinala o dato ou a parte da pantalla que explica unha decisión ou resultado. | Usa o apoio para comprobar unha afirmación; por exemplo, contrasta o previsto co obtido. |
+| Aclaracións e defensa                       | Responde á pregunta sobre o que fixo.                            | Xustifica a decisión cun exemplo e recoñece os seus límites.                 | Ante un cambio proposto, compara alternativas e explica as consecuencias.                |
+
+O [límite de 15 minutos](calendario.md) inclúe a demo. As preguntas van á parte.
+Ante unha dificultade, anotar o feito e o efecto: «esgotou o tempo antes das
+conclusións», «non se vía a xanela que explicaba» ou «a escala era ilexible
+e non se puido interpretar o gráfico». Distinguir unha incidencia da aula
+da xestión do alumno. Non hai desconto fixo por minuto nin por incidencia.
+Se se trata o uso de IA, valorar como contrastou a súa achega.
 
 A exposición está prevista para todo o alumnado polo currículo. As incidencias
 de participación tramítanse segundo a programación, sen convertela en optativa.
 
 ## 4. Demo — 2 puntos
 
-### D1. Preparación da versión e demostración do MVP — 2 puntos
+### D1. Demo do alumno e proba de usuario — 2 puntos
 
-**Evidencias:** construción ou preparación desde unha etiqueta/commit,
-arranque e demostración con datos ficticios e persistencia real.
+D1 distribúe os puntos á metade: **1 punto pola demo realizada polo alumno**
+e **1 punto pola proba dunha persoa do tribunal**. Cada unha das catro filas
+ten o mesmo peso, 0,5 puntos. Anótase un código do 0 ao 3 en cada fila. A
+proporción do código é 0, un terzo, dous terzos ou o total do máximo da fila.
+As filas non se promedian nun nivel global.
 
-Complementa a valoración documental de CA2.8–CA2.9 e CA4.1–CA4.2 coa
-execución práctica, sen repetir puntos polos documentos nin crear outro CA.
+**Vinculación curricular complementaria:** CA2.9 e CA4.1–CA4.2 para os aspectos
+de calidade, o procedemento e os indicadores de avaliación; CA4.6 para a participación de persoas usuarias.
+D1 observa a execución do produto. Non substitúe a documentación valorada en R2
+e R6 nin crea criterios curriculares independentes.
 
-| Nivel        | Descriptor                                                                                                                                                                                                                                                  |
-| ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Insuficiente | Mostra unha parte executable pero non permite relacionar o executado coa versión entregada, completar o percorrido esencial ou comprobar a persistencia. Non explica suficientemente erros ou simulacións.                                                  |
-| Básico       | Identifica a versión, móstraa construíndo ou preparando e arranca a aplicación. Completa un percorrido esencial con datos ficticios, identifica o almacén e comproba persistencia entre execucións ou sesións. Distingue partes reais, simuladas e límites. |
-| Adecuado     | Ademais, comproba un erro ou límite pertinente, explica os resultados e permite seguir a relación entre operación e datos almacenados. O proceso de preparación e execución é claro e repetible.                                                            |
-| Avanzado     | Contrasta os riscos ou supostos máis relevantes mediante comprobacións seleccionadas, interpreta resultados e responde a unha variación razoable da proba. Mostra control do proceso, non máis funcionalidades nin infraestrutura máis complexa.            |
+#### Demo realizada polo alumno — 1 punto
 
-Nas aplicacións interpretadas abonda con preparar o contorno e iniciar a
-versión identificada. Non se esixe un binario. O despregamento pode ser local
-e debe vincularse ao código entregado. Unha URL ou un binario sen procedencia
-comprobable non abondan.
+| Subcriterio            | Básico (1)                                                | Adecuado (2)                                                     | Avanzado (3)                                                                          |
+| ---------------------- | --------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Versión e preparación  | Identifica a etiqueta ou o commit e arranca a aplicación. | Mostra como preparar esa versión seguindo os pasos documentados. | Sinala unha condición da que depende o arranque e mostra como comproba que se cumpre. |
+| Percorrido e resultado | Executa unha operación principal con datos ficticios.     | Completa a tarefa e mostra onde quedou gardado o resultado.      | Reinicia sen borrar os datos e contrasta o que recupera co resultado esperado.        |
 
-Podes descargar dependencias antes, declarándoo. Non é necesario reinstalar
-todo o contorno durante a demo.
+#### Proba feita por unha persoa do tribunal — 1 punto
 
-**Sen demo avaliable: cero en D1.** Ante un fallo, rexístrase o comprobado
-e valórase cos seus límites, sen cero automático nin descontos adicionais.
-As comprobacións adicionais tramítanse polo procedemento do centro e nos
-prazos da convocatoria. Non se garante unha segunda demo.
+Un membro recibe un obxectivo concreto da tarefa principal, non unha lista de
+pasos. As demais persoas observan. A persoa pode explorar por onde empezar e
+como comprobar o resultado. Empregaranse contas e datos ficticios.
+
+| Subcriterio              | Básico (1)                             | Adecuado (2)                                            | Avanzado (3)                                                                         |
+| ------------------------ | -------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| Autonomía na tarefa      | Avanza con indicacións paso a paso.    | Completa a tarefa cunha indicación puntual.             | Atopa o percorrido e completa a tarefa sen axuda de manexo.                          |
+| Comprensión do resultado | Precisa que lle expliquen o resultado. | Recoñece na aplicación se a tarefa se completou ou non. | Sinala o dato, a mensaxe ou o cambio de estado que lle permite explicar que ocorreu. |
+
+Unha persoa do tribunal realiza a proba e as demais observan; as tres valoran
+por separado a mesma evidencia. Aclarar o obxectivo non conta como axuda de
+manexo. Se hai unha incidencia técnica allea ao alumno, rexístrase e non se
+lle atribúe como fallo do produto. Un plan alternativo só acredita o que se
+puidese comprobar.
 
 ## 5. Aplicación común e revisión automatizada
 
@@ -247,6 +279,9 @@ Resumo do previsto nos indicadores, non mínimos independentes de aprobado:
 
 ### Regras comúns
 
+- **Matrices de P1, P2 e D1:** asignar un código 0–3 a cada subcriterio.
+  Todos teñen o mesmo peso dentro do indicador. Calcular os puntos coa fórmula
+  da sección 1. Deixar en branco o non observado e resolvelo antes de pechar a nota.
 - **Nivel:** o máis alto cuxos elementos esenciais estean acreditados.
   Xustifícao con evidencia localizable e indica o cumprido e o ausente.
 - **Carencias:** sen evidencia avaliable, cero no indicador. Evidencia
@@ -273,17 +308,19 @@ As carencias xustifican o nivel do indicador, sen descontos fóra da escala.
 
 ## 6. Exemplos de cálculo
 
-| Caso                                                          | Repositorio | Síntese | Exposición | Demo |    Total |
-| ------------------------------------------------------------- | ----------: | ------: | ---------: | ---: | -------: |
-| Básico en todos os indicadores                                |           3 |    0,25 |       0,75 |    1 |    **5** |
-| Adecuado en todos                                             |         4,5 |   0,375 |      1,125 |  1,5 |  **7,5** |
-| Repositorio e presentación adecuados, sen demo                |         4,5 |   0,375 |      1,125 |    0 |    **6** |
-| Repositorio avanzado, síntese básica, sen exposición nin demo |           6 |    0,25 |          0 |    0 | **6,25** |
+| Caso                                                | Repositorio |    P1 |  P2 |    D1 |     Total |
+| --------------------------------------------------- | ----------: | ----: | --: | ----: | --------: |
+| Básico en todos os indicadores                      |           3 | 0,167 | 0,5 | 0,667 | **4,333** |
+| Adecuado en todos os indicadores                    |         4,5 | 0,333 |   1 | 1,333 | **7,167** |
+| Repositorio e sesión adecuados, sen evidencia en D1 |         4,5 | 0,333 |   1 |     0 | **5,833** |
+| Repositorio avanzado, P1 básico, sen P2 nin D1      |           6 | 0,167 |   0 |     0 | **6,167** |
 
 Os exemplos supoñen que os tres membros coinciden e mostran totais internos.
-As notas oficiais serían 5, 8, 6 e 6, respectivamente. O último caso ilustra
-o aprobado global sen mínimos. Un texto ben presentado non acredita por
-si só o nivel avanzado.
+P1 e D1 poden producir fraccións periódicas: os valores móstranse con tres
+cifras só para facilitar a lectura e o cálculo conserva a fracción exacta.
+As notas oficiais serían 4, 7, 6 e 6, respectivamente. O último caso ilustra
+o aprobado global sen mínimos. Un texto ben presentado non acredita por si só
+o nivel avanzado.
 
 ## 7. Organización e devolución
 
@@ -298,7 +335,8 @@ total sen redondear, nota oficial e melloras.
 | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 2026-12-10 | Engádese o resumo dunha páxina e a listaxe única de evidencias para avaliar. Aclárase que o despregue e a integración continua son evidencias admisibles de R6.                            |
 | 2026-12-11 | Simplifícanse explicacións e referencias. O resumo precisa que o aprobado se determina coa nota oficial tras redondear. Consérvanse os descriptores, con axustes nos signos de puntuación. |
+| 2026-12-15 | Reorganízanse P1, P2 e D1 en subcriterios de peso equivalente, con códigos 0–3. D1 separa a demo do alumno da proba de usuario. Proposta pendente de revisión e comunicación.              |
 
-Os criterios, os pesos e a escala non cambian con esta revisión. A versión
-aplicable comunícase pola aula virtual e non introduce esixencias
-retroactivas.
+Esta revisión propón cambios na escala de P1–D1 e no desglose de D1. Non entra
+en vigor ata a súa aprobación e comunicación ao alumnado; non introduce
+esixencias retroactivas.
