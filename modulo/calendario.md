@@ -2,13 +2,14 @@
 
 ## Comunicación da presentación
 
-A titoría comunicará directamente a cada estudante a data, a hora e o lugar
-ou modalidade da súa presentación mediante un **issue específico no seu
-repositorio privado**, dedicado á presentación do proxecto.
+A defensa é **presencial**, salvo que a titoría comunique outra modalidade por
+causa de forza maior. Nun **issue específico no repositorio privado do estudante**,
+a titoría indica o día, a hora e o lugar da defensa e a **data e hora exactas
+do peche da entrega: 48 horas naturais antes da defensa**. Por exemplo, para
+unha defensa o xoves ás 12:00, a entrega pecha o martes ás 12:00.
 
-Nese issue indicaranse tamén o prazo de entrega de `proy-entrega-v1` e as
-copias da síntese que debe levar. A hora de presentación non fixa por si soa
-o prazo de entrega. Os cambios comunicaranse no mesmo issue.
+Se se reprograma a defensa, a titoría actualiza o mesmo issue e indica
+expresamente se se mantén a entrega xa fixada ou cal é o novo vencemento.
 
 Este calendario público recolle a organización común, sen datas, horas nin
 asignacións individuais. O issue é privado porque pertence ao repositorio
@@ -16,18 +17,14 @@ privado; non se publicarán aquí os seus enlaces nin os datos do alumnado.
 
 ## Tempos de cada presentación
 
-| Actuación                                          |                Duración |
-| -------------------------------------------------- | ----------------------: |
-| Entrega e lectura da síntese impresa polo tribunal |      5 minutos iniciais |
-| Exposición **incluíndo a demo**                    | Ata 15 minutos en total |
-| Preguntas do tribunal                              |          Ata 10 minutos |
+O tribunal le a síntese antes de iniciar o cronómetro. Desde o comezo da
+exposición hai **20 minutos en total** para a presentación oral e visual, a
+demo (incluída a proba de usuario) e as preguntas e respostas.
 
-A exposición e a demo comparten os quince minutos, aínda que teñan
-puntuacións diferentes. A lectura inicial queda fóra dese tempo.
-
-As duracións indicadas son máximas, agás os cinco minutos iniciais de lectura.
-O tempo entre presentacións resérvase para valoracións
-e preparación da seguinte sesión. Non amplía a presentación do alumnado.
+A titoría avisa nos minutos **10 e 15**; no minuto **20** anuncia o fin e
+pecha a defensa. O aviso dos 15 minutos serve de referencia para dar paso
+ás preguntas se aínda non comezaron. A valoración posterior do tribunal
+queda fóra dese tempo.
 
 ## Seguimento e entregas
 
@@ -35,12 +32,14 @@ As [catro revisións](guia.md#81-seguimento-continuo) acórdanse coa titoría
 segundo o progreso e rexístranse no repositorio. As horas de presentación
 non son prazos de revisión.
 
-A entrega identifica unha versión estable e a síntese en PDF, no prazo
-comunicado no issue da presentación para permitir preparar e distribuír o
-informe previo.
+Avalíase a **última etiqueta de entrega comunicada pola aula virtual e
+accesible no repositorio privado ao peche do prazo**. A titoría rexistra a
+etiqueta e o commit ao que apunta. Un commit posterior na rama non cambia
+a versión que se corrixe.
 
-O alumnado trae a mesma síntese impresa, coas copias indicadas nese issue.
-Non se imprime unha memoria nin o informe docente.
+O alumnado trae **tres copias impresas de `docs/sintese.pdf`**, unha para cada
+membro do tribunal. Deben corresponder á versión etiquetada e ter un máximo de
+dúas páxinas cada unha. É o único documento que se lle pide en papel.
 
 ## Recuperación e outras convocatorias
 

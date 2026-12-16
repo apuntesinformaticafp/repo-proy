@@ -31,7 +31,7 @@ Se non houbo ocasión de observar a fila, déixaa en branco e rexístrao para re
 | **Recursos visuais e ferramentas informáticas**<br>¿Que axudan a entender? | Emprega un apoio informático e o esencial lese desde o tribunal. | Sinala o dato ou a parte da pantalla que explica unha decisión ou resultado. | Usa o apoio para comprobar unha afirmación; por exemplo, contrasta o previsto co obtido. |        |
 | **Aclaracións e defensa**<br>¿Como xustifica as súas decisións?            | Responde á pregunta sobre o que fixo.                            | Xustifica a decisión cun exemplo e recoñece os seus límites.                 | Ante un cambio proposto, compara alternativas e explica as consecuencias.                |        |
 
-**Observacións P2**　　 Exposición e demo (incluída a proba): ______ / 15 min máx. As preguntas van á parte.
+**Observacións P2**　　 Defensa completa (exposición, demo e preguntas): ______ / 20 min máx.
 
 ---
 

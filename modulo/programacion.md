@@ -176,8 +176,9 @@ para documentos, código e revisións. As decisións de alcance e as indicación
 relevantes quedan por escrito.
 
 A copia do estudante será privada, con acceso para a titoría e o profesorado
-do tribunal que participe e o solicite. A versión entregada identificarase
-mediante a etiqueta `proy-entrega-v1`, resolta a un commit concreto.
+do tribunal que participe e o solicite. Avalíase a última etiqueta de entrega
+comunicada pola aula virtual e accesible ao peche do prazo. O commit ao que
+apunta identifica a versión dos catro PDF que se preparan para o tribunal.
 
 A [guía](guia.md#3-documentación-curta-e-visual) fixa formatos e cómputo:
 **2.000 palabras orientativas e 3.000 de máximo global** entre o README técnico
@@ -189,18 +190,21 @@ Na demo construirase ou prepararase a aplicación desde a versión identificada
 e demostrarase o percorrido esencial e a persistencia. Os executables,
 dependencias descargadas e datos locais non se versionan.
 
-Antes da sesión, o tribunal recibe a rúbrica e o informe previo, coa proposta
-revisable de ata 6 puntos. Cada docente usa as follas de [nota documental](tribunal/propuesta-nota.md) e de [presentación e demo](tribunal/hoja-individual.md).
+Cada membro do tribunal confirma a proposta documental da titoría ou modifica
+con xustificación os puntos de R1–R6 na [folla de nota documental](tribunal/propuesta-nota.md)
+(ata 6 puntos). Na [folla de presentación e demo](tribunal/hoja-individual.md)
+valora a síntese escrita (P1, 0,5), a exposición oral e visual e as respostas
+(P2, 1,5), e a demo coa proba de usuario (D1, 2).
 A consolidación e o arquivo son dixitais e privados. O papel é apoio temporal.
 
 ### Calendario e duración da sesión
 
-O [calendario](calendario.md) detalla a organización común das presentacións.
-Cada sesión reserva **5 minutos de lectura**, **ata 15 de exposición e demo
-conxuntas** e **ata 10 de preguntas**.
-
-A titoría comunica data, hora, lugar ou modalidade e prazo de entrega nun
-issue dedicado á presentación no repositorio privado de cada estudante.
+A defensa é presencial salvo cambio comunicado por forza maior. A titoría
+convoca por issue no repositorio privado do estudante, co día, a hora, o lugar
+e o vencemento da entrega: **48 horas naturais antes da defensa**.
+O tribunal le a síntese antes da exposición. A defensa completa, incluídas
+a demo e as preguntas, dura **20 minutos como máximo**. Os avisos da titoría
+e as copias da síntese detállanse no [calendario](calendario.md).
 As datas das catro revisións acórdanse e rexístranse coa
 titoría. A recuperación atéñese á convocatoria aplicable, sen segunda defensa
 automática nin convocatoria de xuño presumida.

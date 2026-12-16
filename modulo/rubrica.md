@@ -24,7 +24,7 @@ Consulta rápida. En caso de dúbida, aplícanse as seccións 1 a 5.
 | R4        | Planificación, execución, permisos e riscos                                   |      1 |
 | R5        | Seguimento, decisións, incidencias e cambios                                  |      1 |
 | R6        | Validación documentada e reproducibilidade da versión                         |      1 |
-| P1        | Síntese escrita de dúas páxinas                                               |    0,5 |
+| P1        | Síntese escrita de ata dúas páxinas                                           |    0,5 |
 | P2        | Exposición e respostas                                                        |    1,5 |
 | D1        | Demo do alumno e proba de usuario                                             |      2 |
 
@@ -175,7 +175,8 @@ realizadas. O despregamento, se o hai, pode ser local ou remoto.
 
 ### P1. Síntese escrita — 0,5 puntos
 
-**Evidencias:** `docs/sintese.pdf`, máximo dúas páxinas, e a mesma copia impresa.
+**Evidencias:** `docs/sintese.pdf`, de ata dúas páxinas, e as copias impresas
+desa mesma versión para os tres membros do tribunal.
 **CA principais:** CA5.1–CA5.8.
 
 Puntúase a síntese comunicativa dos elementos indicados na matriz, sen repetir
@@ -210,7 +211,8 @@ Sen exposición avaliable, cero en P2. P1 e os demais bloques mantéñense.
 | Recursos visuais e ferramentas informáticas | Emprega un apoio informático e o esencial lese desde o tribunal. | Sinala o dato ou a parte da pantalla que explica unha decisión ou resultado. | Usa o apoio para comprobar unha afirmación; por exemplo, contrasta o previsto co obtido. |
 | Aclaracións e defensa                       | Responde á pregunta sobre o que fixo.                            | Xustifica a decisión cun exemplo e recoñece os seus límites.                 | Ante un cambio proposto, compara alternativas e explica as consecuencias.                |
 
-O [límite de 15 minutos](calendario.md) inclúe a demo. As preguntas van á parte.
+O [límite de 20 minutos](calendario.md) abrangue toda a defensa: exposición,
+demo coa proba de usuario e preguntas e respostas.
 Ante unha dificultade, anotar o feito e o efecto: «esgotou o tempo antes das
 conclusións», «non se vía a xanela que explicaba» ou «a escala era ilexible
 e non se puido interpretar o gráfico». Distinguir unha incidencia da aula
@@ -267,14 +269,14 @@ puidese comprobar.
 
 Resumo do previsto nos indicadores, non mínimos independentes de aprobado:
 
-- Unha versión identificable do repositorio (etiqueta ou commit),
-  accesible para a corrección.
+- A última etiqueta de entrega comunicada e accesible ao peche do prazo
+  e o commit ao que apunta.
 - Os documentos de `docs/01` a `docs/08` e `proyecto/README.md` da versión
   entregada.
 - Unha aplicación que se poida preparar e arrancar, aínda que sexa en
   local.
-- A síntese de dúas páxinas e a copia impresa, cando a convocatoria a
-  esixa.
+- A síntese de ata dúas páxinas e as copias impresas indicadas no
+  [calendario](calendario.md).
 - Presenza na franxa asignada para a exposición e a demo.
 
 ### Regras comúns

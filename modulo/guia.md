@@ -108,12 +108,12 @@ comunícao e revógao: borralo do último arquivo non o elimina do historial.
 Antes da entrega:
 
 - Autoavalía as evidencias coa [rúbrica](rubrica.md).
-- Comunica pola aula virtual a versión `proy-entrega-v1`, no prazo da convocatoria.
-- Exporta `docs/sintese.md` a `docs/sintese.pdf`, comproba o máximo de dúas
-  páxinas e leva esa mesma versión impresa, co número de copias indicado.
-- Prepara exposición e demo nun máximo conxunto de 15 minutos e ata
-  10 minutos de preguntas. A lectura inicial da síntese ten cinco minutos
-  propios. Consulta o [calendario](calendario.md).
+- Inclúe `docs/sintese.pdf` (máximo dúas páxinas) na versión que etiquetas.
+  Publica a etiqueta no repositorio privado e comunícaa pola aula virtual.
+  O prazo pecha 48 horas naturais antes da defensa. O issue indica o vencemento exacto.
+- Leva as copias impresas desa mesma síntese indicadas no [calendario](calendario.md).
+- Prepara unha defensa de **20 minutos como máximo**, contando exposición oral
+  e visual, demo, proba de usuario e preguntas. Reserva tempo para as respostas.
 
 As follas do tribunal son modelos docentes. Non debes imprimilas nin gardar
 valoracións na túa entrega.
@@ -154,12 +154,15 @@ cero nin suspenso automático.
 
 Cada etiqueta identifica un commit e non se move nin sobrescribe.
 Para outra versión dunha revisión, usa, por exemplo, `proy-revision-02-v2`.
-A entrega ao tribunal usa `proy-entrega-v1` e a recuperación, cando proceda,
-`proy-recuperacion-v1`.
+A primeira entrega ao tribunal usa `proy-entrega-v1`. Se a actualizas dentro
+do prazo, crea e comunica unha nova etiqueta (por exemplo, `proy-entrega-v2`).
+A recuperación, cando proceda, usa `proy-recuperacion-v1`.
 
 ### 8.2. Preparación previa á sesión
 
-1. O alumnado comunica a versión de entrega pola aula virtual.
+1. Ao peche, a titoría toma a última etiqueta de entrega comunicada pola aula
+   virtual e accesible no repositorio. Rexistra o commit ao que apunta; non
+   substitúe esa referencia polo último commit da rama.
 2. Elabórase o **informe previo de R1–R6**, con proposta de ata **6 puntos**,
    evidencias e límites. A automatización é un apoio revisable segundo a
    [rúbrica](rubrica.md#5-aplicación-común-e-revisión-automatizada).
@@ -234,7 +237,7 @@ O alumno recibe a devolución en Markdown.
   exporta `propuesta_nota_doc_A.pdf`, substituíndo `A` polo nome do alumno.
   Este PDF individual gárdase no `inbox/` privado do curso, no cartafol da
   versión revisada, para que a titoría o envíe ao tribunal.
-  Se cambia a entrega antes da sesión, revisar os indicadores afectados,
+  Se cambia a entrega dentro do prazo, revisar os indicadores afectados,
   identificar a nova etiqueta, commit e data e conservar a revisión anterior.
 - **[Avaliación da presentación e da demo](tribunal/hoja-individual.md).**
   Entregar unha copia en branco por membro para P1, P2 e D1. Acompañar os
@@ -256,8 +259,9 @@ automaticamente.
 ### 8.3. Sesión de presentación
 
 O [calendario](calendario.md) detalla a organización común. A titoría comunica
-data, hora, lugar ou modalidade, prazo de entrega e copias da síntese nun
-issue dedicado á presentación no repositorio privado de cada estudante.
+o día, a hora, o lugar e o vencemento da entrega nun issue dedicado á defensa
+presencial no repositorio privado de cada estudante. Un cambio de modalidade
+por forza maior comunícase no mesmo issue.
 Os datos persoais quedan fóra do calendario público.
 
 O tribunal le a síntese e observa a exposición, a demo e as respostas.
