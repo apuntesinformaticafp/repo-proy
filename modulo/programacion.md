@@ -202,9 +202,10 @@ A consolidación e o arquivo son dixitais e privados. O papel é apoio temporal.
 A defensa é presencial salvo cambio comunicado por forza maior. A titoría
 convoca por issue no repositorio privado do estudante, co día, a hora, o lugar
 e o vencemento da entrega: **48 horas naturais antes da defensa**.
-O tribunal le a síntese antes da exposición. A defensa completa, incluídas
-a demo e as preguntas, dura **20 minutos como máximo**. Os avisos da titoría
-e as copias da síntese detállanse no [calendario](calendario.md).
+O tribunal le a síntese durante **5 minutos**. A presentación dura **ata
+15 minutos**, coa demo e a proba de usuario. As preguntas teñen **5 minutos
+propios, ampliables ata 10**. Os avisos e as copias detállanse no
+[calendario](calendario.md).
 As datas das catro revisións acórdanse e rexístranse coa
 titoría. A recuperación atéñese á convocatoria aplicable, sen segunda defensa
 automática nin convocatoria de xuño presumida.
@@ -218,8 +219,9 @@ R1–R6 reciben un coeficiente sobre o seu máximo:
 **adecuado: 75 %** ou **avanzado: 100 %**.
 
 En P1, P2 e D1 cada membro puntúa por separado os subcriterios da matriz
-con códigos **0, 1, 2 ou 3** (0 = sen evidencia ou moi deficiente; 1 = básico;
-2 = adecuado; 3 = avanzado). Todos os subcriterios do mesmo indicador pesan
+con códigos **0, 1, 2 ou 3**. O 0 indica ausencia de evidencia ou evidencia
+por debaixo do básico. Os códigos 1, 2 e 3 indican básico, adecuado e avanzado.
+Se non houbo ocasión de observar, a fila queda pendente. Todos os subcriterios do mesmo indicador pesan
 igual: `puntos = máximo × suma dos códigos / (3 × número de subcriterios)`.
 Os códigos 0, 1, 2 e 3 corresponden, respectivamente, a 0, ⅓, ⅔ e 1
 do máximo do subcriterio. No cálculo úsanse as fraccións exactas.

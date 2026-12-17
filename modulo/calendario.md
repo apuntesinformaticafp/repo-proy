@@ -17,14 +17,15 @@ privado; non se publicarán aquí os seus enlaces nin os datos do alumnado.
 
 ## Tempos de cada presentación
 
-O tribunal le a síntese antes de iniciar o cronómetro. Desde o comezo da
-exposición hai **20 minutos en total** para a presentación oral e visual, a
-demo (incluída a proba de usuario) e as preguntas e respostas.
+| Fase                                                      |                    Tempo |
+| --------------------------------------------------------- | -----------------------: |
+| Lectura da síntese (`docs/sintese.pdf`) polo tribunal     |                    5 min |
+| Presentación oral e visual, coa demo e a proba de usuario |               Ata 15 min |
+| Preguntas e respostas                                     | 5 min, ampliables ata 10 |
 
-A titoría avisa nos minutos **10 e 15**; no minuto **20** anuncia o fin e
-pecha a defensa. O aviso dos 15 minutos serve de referencia para dar paso
-ás preguntas se aínda non comezaron. A valoración posterior do tribunal
-queda fóra dese tempo.
+A titoría avisa aos 10 minutos de presentación e dá paso ás preguntas ao
+rematar, como máximo no minuto 15. Os tempos de lectura e de preguntas son
+separados. A deliberación do tribunal queda fóra destes tempos.
 
 ## Seguimento e entregas
 

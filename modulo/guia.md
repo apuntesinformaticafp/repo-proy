@@ -112,8 +112,9 @@ Antes da entrega:
   Publica a etiqueta no repositorio privado e comunícaa pola aula virtual.
   O prazo pecha 48 horas naturais antes da defensa. O issue indica o vencemento exacto.
 - Leva as copias impresas desa mesma síntese indicadas no [calendario](calendario.md).
-- Prepara unha defensa de **20 minutos como máximo**, contando exposición oral
-  e visual, demo, proba de usuario e preguntas. Reserva tempo para as respostas.
+- Prepara **ata 15 minutos de presentación**, incluídas demo e proba de usuario.
+  Antes, o tribunal le a síntese durante 5 minutos. Despois, dispón de 5 minutos
+  para preguntas, ampliables ata 10.
 
 As follas do tribunal son modelos docentes. Non debes imprimilas nin gardar
 valoracións na túa entrega.
@@ -194,12 +195,18 @@ versión**, sen subcartafoles. Nel quedan só estes catro PDF para o tribunal:
 | `presentacion-demo.pdf`    | [Folla de presentación e demo](tribunal/hoja-individual.md) | Identifica o proxecto e a sesión. Deixa en branco os códigos e as observacións para cada membro.                                                                               |
 
 Antes de dar o cartafol por listo, abre os catro PDF: contrasta a etiqueta e
-o commit, comproba a paxinación e as casillas, e verifica que a proposta de
+o commit, comproba a paxinación, as casillas e os catro bordos de cada táboa,
+e verifica que a proposta de
 nota coincide co informe de corrección fila por fila. Se falta a devolución
 aprobada desa versión, queda pendente: non uses a dunha entrega anterior.
 Se cambia a entrega, revisa as evidencias afectadas e prepara os catro PDF
 nun cartafol novo, sen sobrescribir o anterior. O cartafol queda para
 revisión docente; o envío por correo é un paso posterior.
+
+Na exportación, usa A4 e axusta as táboas ao ancho útil da páxina. Permite
+saltos de liña nas celas, tamén en rutas e identificadores longos. Se un
+cadro non cabe, repárteo ou cambia a orientación. Non recortes os bordos nin
+reduzas a letra ata dificultar a lectura ou a anotación.
 
 **Primeiro, devolución de cada entrega.** Usar o [modelo de informe de corrección](tribunal/propuesta-tutoria.md)
 como guía e adaptar a redacción ao proxecto e ao idioma do alumno. Unha vez revisada a nova versión,

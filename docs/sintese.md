@@ -2,7 +2,10 @@
 
 > **Instrucións · PDF de máximo dúas páxinas**
 >
-> Selecciona o esencial para que o tribunal entenda a entrega.
+> Escribe para quen non coñece o proxecto. En cinco minutos debe entender
+> que problema aborda, que fixeches e que resultados comprobaches.
+> Usa títulos claros e destaca o esencial. Inclúe imaxes, táboas ou diagramas
+> se explican algo mellor ca o texto, non para encher páxinas.
 >
 > - ¿Que problema abordaches, para quen e con que obxectivo?
 > - ¿Que solución adoptaches, que traballo realizaches e que decisións de

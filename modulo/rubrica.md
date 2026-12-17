@@ -52,9 +52,11 @@ tras o redondeo establecido**, sen mínimos por bloque.
 
 Para R1–R6: **puntos = máximo do indicador × coeficiente do nivel**.
 
-Para P1, P2 e D1, cada membro asigna a cada subcriterio un código: **0**
-(sen evidencia ou moi deficiente), **1** (básico), **2** (adecuado) ou **3**
-(avanzado). Os subcriterios dun mesmo indicador pesan igual:
+Para P1, P2 e D1, cada membro asigna a cada subcriterio o nivel máis alto
+acreditado: **1** (básico), **2** (adecuado) ou **3** (avanzado). Usa **0**
+se, ao valorar a fila, non hai evidencia ou non se alcanza o básico. Se
+non houbo ocasión de observala, queda **pendente**, non a cero.
+Os subcriterios dun mesmo indicador pesan igual:
 `puntos = máximo do indicador × suma dos códigos / (3 × número de subcriterios)`.
 Un código 1 representa un terzo do máximo do subcriterio e un código 2, dous
 terzos. As filas non se agrupan nunha segunda nota nin se promedian entre si.
@@ -181,16 +183,25 @@ desa mesma versión para os tres membros do tribunal.
 
 Puntúase a síntese comunicativa dos elementos indicados na matriz, sen repetir
 a nota técnica. Os tres subcriterios teñen o mesmo peso.
+
+Nos cinco minutos de lectura, unha persoa do tribunal que non coñece o
+proxecto debe poder entender que problema aborda, que traballo se fixo e
+que resultados se comprobaron. En cada fila, valórase se a selección e a
+organización da información permiten atopar e entender o esencial. As
+imaxes, táboas ou diagramas contan cando axudan a explicalo. Un texto ben
+organizado pode cumprir o mesmo propósito. O acabado visual e o uso de IA
+non dan nin quitan puntos por si mesmos.
+
 A falta de papel non implica cero se hai PDF avaliable. A lectura previa
 e as copias réxense polo [calendario](calendario.md).
 
 #### Matriz de observación da síntese
 
-| Subcriterio                     | Básico (1)                                                   | Adecuado (2)                                                             | Avanzado (3)                                                                        |
-| ------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- |
-| Problema, obxectivos e solución | Identifica a quen se dirixe, a necesidade e a solución.      | Explica o obxectivo e como a solución responde á necesidade.             | Indica como detectou a necesidade e delimita que parte resolve.                     |
-| Proceso e decisións             | Resume as actividades principais e identifica unha decisión. | Explica por que tomou unha decisión de planificación ou seguimento.      | Usa unha evidencia do seguimento para xustificar por que mantivo ou cambiou o plan. |
-| Resultados e balance            | Describe un resultado e extrae unha conclusión.              | Relaciona o resultado coa necesidade e sinala un límite ou unha mellora. | Distingue o comprobado do suposto e xustifica a mellora que priorizaría.            |
+| Subcriterio                     | Básico (1)                                         | Adecuado (2)                                                        | Avanzado (3)                                                           |
+| ------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Problema, obxectivos e solución | Identifica destinatarios, necesidade e solución.   | Explica o obxectivo e como a solución responde á necesidade.        | Explica como detectou a necesidade e delimita que parte resolve.       |
+| Proceso e decisións             | Resume as tarefas principais e cita unha decisión. | Explica por que tomou unha decisión de planificación ou seguimento. | Xustifica con evidencias por que mantivo ou cambiou o plan.            |
+| Resultados e balance            | Describe un resultado e extrae unha conclusión.    | Relaciona o resultado coa necesidade e sinala un límite ou mellora. | Distingue comprobacións de supostos e xustifica a mellora prioritaria. |
 
 P1 valora o PDF. Os apoios que se mostran durante a exposición valóranse en P2.
 
@@ -205,14 +216,16 @@ Sen exposición avaliable, cero en P2. P1 e os demais bloques mantéñense.
 
 #### Matriz de observación da exposición e das respostas
 
-| Subcriterio                                 | Básico                                                           | Adecuado                                                                     | Avanzado                                                                                 |
-| ------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| Organización, ritmo e peche                 | Presenta a idea principal cunha orde comprensible.               | Enlaza exposición e demo e chega á conclusión dentro do tempo.               | Selecciona os detalles que explican o resultado clave e retómao no peche.                |
-| Recursos visuais e ferramentas informáticas | Emprega un apoio informático e o esencial lese desde o tribunal. | Sinala o dato ou a parte da pantalla que explica unha decisión ou resultado. | Usa o apoio para comprobar unha afirmación; por exemplo, contrasta o previsto co obtido. |
-| Aclaracións e defensa                       | Responde á pregunta sobre o que fixo.                            | Xustifica a decisión cun exemplo e recoñece os seus límites.                 | Ante un cambio proposto, compara alternativas e explica as consecuencias.                |
+| Subcriterio                     | Básico                                             | Adecuado                                                            | Avanzado                                                                  |
+| ------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Organización, ritmo e peche     | Expón a idea principal nunha orde clara.           | Enlaza exposición e demo. Pecha dentro do tempo.                    | Selecciona os detalles que explican o resultado clave e retómao no peche. |
+| Recursos visuais e informáticos | Usa un apoio informático lexible desde o tribunal. | Sinala o dato ou a pantalla que explica unha decisión ou resultado. | Usa o apoio para comprobar unha afirmación.                               |
+| Aclaracións e defensa           | Responde sobre o traballo realizado.               | Xustifica unha decisión cun exemplo e recoñece os seus límites.     | Ante un cambio, compara opcións e explica as consecuencias.               |
 
-O [límite de 20 minutos](calendario.md) abrangue toda a defensa: exposición,
-demo coa proba de usuario e preguntas e respostas.
+O [calendario](calendario.md) separa 5 minutos de lectura, ata 15 de
+presentación coa demo e a proba de usuario, e 5 de preguntas, ampliables
+ata 10. En organización e ritmo conta o tempo de presentación. As respostas
+valóranse na súa propia fila.
 Ante unha dificultade, anotar o feito e o efecto: «esgotou o tempo antes das
 conclusións», «non se vía a xanela que explicaba» ou «a escala era ilexible
 e non se puido interpretar o gráfico». Distinguir unha incidencia da aula
@@ -239,10 +252,10 @@ e R6 nin crea criterios curriculares independentes.
 
 #### Demo realizada polo alumno — 1 punto
 
-| Subcriterio            | Básico (1)                                                | Adecuado (2)                                                     | Avanzado (3)                                                                          |
-| ---------------------- | --------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Versión e preparación  | Identifica a etiqueta ou o commit e arranca a aplicación. | Mostra como preparar esa versión seguindo os pasos documentados. | Sinala unha condición da que depende o arranque e mostra como comproba que se cumpre. |
-| Percorrido e resultado | Executa unha operación principal con datos ficticios.     | Completa a tarefa e mostra onde quedou gardado o resultado.      | Reinicia sen borrar os datos e contrasta o que recupera co resultado esperado.        |
+| Subcriterio            | Básico (1)                                            | Adecuado (2)                                            | Avanzado (3)                                                     |
+| ---------------------- | ----------------------------------------------------- | ------------------------------------------------------- | ---------------------------------------------------------------- |
+| Versión e preparación  | Identifica etiqueta ou commit e arranca a aplicación. | Mostra a preparación da versión cos pasos documentados. | Comproba unha condición necesaria para o arranque.               |
+| Percorrido e resultado | Executa unha operación principal con datos ficticios. | Completa a tarefa e mostra onde se gardou o resultado.  | Reinicia sen borrar os datos e compara o recuperado co esperado. |
 
 #### Proba feita por unha persoa do tribunal — 1 punto
 
@@ -250,12 +263,12 @@ Un membro recibe un obxectivo concreto da tarefa principal, non unha lista de
 pasos. As demais persoas observan. A persoa pode explorar por onde empezar e
 como comprobar o resultado. Empregaranse contas e datos ficticios.
 
-| Subcriterio              | Básico (1)                             | Adecuado (2)                                            | Avanzado (3)                                                                         |
-| ------------------------ | -------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Autonomía na tarefa      | Avanza con indicacións paso a paso.    | Completa a tarefa cunha indicación puntual.             | Atopa o percorrido e completa a tarefa sen axuda de manexo.                          |
-| Comprensión do resultado | Precisa que lle expliquen o resultado. | Recoñece na aplicación se a tarefa se completou ou non. | Sinala o dato, a mensaxe ou o cambio de estado que lle permite explicar que ocorreu. |
+| Subcriterio              | Básico (1)                             | Adecuado (2)                                  | Avanzado (3)                                                        |
+| ------------------------ | -------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------- |
+| Autonomía na tarefa      | Avanza con indicacións paso a paso.    | Completa a tarefa cunha indicación puntual.   | Atopa o percorrido e completa a tarefa sen axuda de manexo.         |
+| Comprensión do resultado | Precisa que lle expliquen o resultado. | Recoñece na aplicación se completou a tarefa. | Explica o resultado a partir dun dato, mensaxe ou cambio de estado. |
 
-Unha persoa do tribunal realiza a proba e as demais observan; as tres valoran
+Unha persoa do tribunal realiza a proba e as demais observan. As tres valoran
 por separado a mesma evidencia. Aclarar o obxectivo non conta como axuda de
 manexo. Se hai unha incidencia técnica allea ao alumno, rexístrase e non se
 lle atribúe como fallo do produto. Un plan alternativo só acredita o que se
@@ -338,6 +351,7 @@ total sen redondear, nota oficial e melloras.
 | 2026-12-10 | Engádese o resumo dunha páxina e a listaxe única de evidencias para avaliar. Aclárase que o despregue e a integración continua son evidencias admisibles de R6.                            |
 | 2026-12-11 | Simplifícanse explicacións e referencias. O resumo precisa que o aprobado se determina coa nota oficial tras redondear. Consérvanse os descriptores, con axustes nos signos de puntuación. |
 | 2026-12-15 | Reorganízanse P1, P2 e D1 en subcriterios de peso equivalente, con códigos 0–3. D1 separa a demo do alumno da proba de usuario. Proposta pendente de revisión e comunicación.              |
+| 2026-12-17 | Sepáranse os tempos de lectura, presentación e preguntas. Aclárase a aplicación dos códigos e simplifícanse os descritores de sesión, cos mesmos pesos e fórmulas.                         |
 
 Esta revisión propón cambios na escala de P1–D1 e no desglose de D1. Non entra
 en vigor ata a súa aprobación e comunicación ao alumnado; non introduce

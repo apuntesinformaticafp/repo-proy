@@ -1,20 +1,22 @@
 # Proposta de nota documental
 
-Proxecto: __________________
+**Proxecto:** __________________________________________
 
-**Data:** ________________________　　　 **N.º de tribunal:** __________
+**Data:** ____________ · **Membro do tribunal:** ________
 
-**Etiqueta da entrega:** ________________________　　 **Commit:** ________________________________________
+**Etiqueta da entrega:** __________________________
 
-| Indicador                                       | Proposta da titoría | A miña valoración |
-| ----------------------------------------------- | :-----------------: | :---------------: |
-| R1 · Contexto, necesidade e alcance             |                     |                   |
-| R2 · Deseño técnico e datos                     |                     |                   |
-| R3 · Recursos, custos e condicionantes          |                     |                   |
-| R4 · Planificación, execución e riscos          |                     |                   |
-| R5 · Seguimento, decisións e cambios            |                     |                   |
-| R6 · Validación documentada e reproducibilidade |                     |                   |
-| **Total documental sobre 6**                    |                     |                   |
+**Commit:** ________________________________________
+
+| Indicador                                       | Titoría | Tribunal |
+| ----------------------------------------------- | :-----: | :------: |
+| R1 · Contexto, necesidade e alcance             |         |          |
+| R2 · Deseño técnico e datos                     |         |          |
+| R3 · Recursos, custos e condicionantes          |         |          |
+| R4 · Planificación, execución e riscos          |         |          |
+| R5 · Seguimento, decisións e cambios            |         |          |
+| R6 · Validación documentada e reproducibilidade |         |          |
+| **Total documental sobre 6**                    |         |          |
 
 Sen evidencia (0) / Insuficiente (0,25) / Básico (0,50) / Adecuado (0,75) / Avanzado (1)
 

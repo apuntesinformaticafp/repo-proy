@@ -1,21 +1,30 @@
 # Avaliación da presentación e da demo
 
-**Proxecto:** _________________________________________________________________
+**Proxecto:** __________________________________________
 
-**Data:** ________________________　　　 **N.º de tribunal:** __________
+**Data:** ____________ · **Membro do tribunal:** ________
 
-**Etiqueta da entrega:** ________________________　　 **Commit:** ________________________________________
+**Etiqueta da entrega:** __________________________
 
-Anota un código do **0 ao 3** por fila. **0:** sen evidencia ou moi deficiente · **1:** básico (⅓) · **2:** adecuado (⅔) · **3:** avanzado (total).
-Se non houbo ocasión de observar a fila, déixaa en branco e rexístrao para resolvelo antes de pechar a nota.
+**Commit:** ________________________________________
+
+**Tempos:** lectura da síntese, 5 min. Presentación con demo e proba de usuario,
+ata 15 min. Preguntas, 5 min, ampliables ata 10.
+
+Anota o nivel máis alto acreditado en cada fila: **1** (básico), **2** (adecuado)
+ou **3** (avanzado). Usa **0** se non hai evidencia ou non se alcanza o básico.
+Se non houbo ocasión de observar, deixa a fila en branco e rexistra o motivo.
 
 ## P1 · Síntese escrita — 0,5 puntos
 
-| Que observar · CA5.1–5.8                                                  | 1 · Básico                                                   | 2 · Adecuado                                                             | 3 · Avanzado                                                                        | Código |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | :----: |
-| **Problema, obxectivos e solución**<br>¿Que problema resolve e para quen? | Identifica a quen se dirixe, a necesidade e a solución.      | Explica o obxectivo e como a solución responde á necesidade.             | Indica como detectou a necesidade e delimita que parte resolve.                     |        |
-| **Proceso e decisións**<br>¿Como organizou e seguiu o traballo?           | Resume as actividades principais e identifica unha decisión. | Explica por que tomou unha decisión de planificación ou seguimento.      | Usa unha evidencia do seguimento para xustificar por que mantivo ou cambiou o plan. |        |
-| **Resultados e balance**<br>¿Que conseguiu e que queda pendente?          | Describe un resultado e extrae unha conclusión.              | Relaciona o resultado coa necesidade e sinala un límite ou unha mellora. | Distingue o comprobado do suposto e xustifica a mellora que priorizaría.            |        |
+En 5 min, ¿enténdense o problema, o traballo feito e os resultados comprobados?
+Valora en cada fila se a organización do PDF facilita esa lectura.
+
+| Que observar · CA5.1–5.8        | 1 · Básico                                         | 2 · Adecuado                                                        | 3 · Avanzado                                                           | Código |
+| ------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------- | :----: |
+| Problema, obxectivos e solución | Identifica destinatarios, necesidade e solución.   | Explica o obxectivo e como a solución responde á necesidade.        | Explica como detectou a necesidade e delimita que parte resolve.       |        |
+| Proceso e decisións             | Resume as tarefas principais e cita unha decisión. | Explica por que tomou unha decisión de planificación ou seguimento. | Xustifica con evidencias por que mantivo ou cambiou o plan.            |        |
+| Resultados e balance            | Describe un resultado e extrae unha conclusión.    | Relaciona o resultado coa necesidade e sinala un límite ou mellora. | Distingue comprobacións de supostos e xustifica a mellora prioritaria. |        |
 
 **Observacións P1**
 
@@ -25,13 +34,15 @@ Se non houbo ocasión de observar a fila, déixaa en branco e rexístrao para re
 
 ## P2 · Exposición e respostas — 1,5 puntos
 
-| Que observar · CA5.9–5.10                                                  | 1 · Básico                                                       | 2 · Adecuado                                                                 | 3 · Avanzado                                                                             | Código |
-| -------------------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | :----: |
-| **Organización, ritmo e peche**<br>¿Pódese seguir o fío ata a conclusión?  | Presenta a idea principal cunha orde comprensible.               | Enlaza exposición e demo e chega á conclusión dentro do tempo.               | Selecciona os detalles que explican o resultado clave e retómao no peche.                |        |
-| **Recursos visuais e ferramentas informáticas**<br>¿Que axudan a entender? | Emprega un apoio informático e o esencial lese desde o tribunal. | Sinala o dato ou a parte da pantalla que explica unha decisión ou resultado. | Usa o apoio para comprobar unha afirmación; por exemplo, contrasta o previsto co obtido. |        |
-| **Aclaracións e defensa**<br>¿Como xustifica as súas decisións?            | Responde á pregunta sobre o que fixo.                            | Xustifica a decisión cun exemplo e recoñece os seus límites.                 | Ante un cambio proposto, compara alternativas e explica as consecuencias.                |        |
+| Que observar · CA5.9–5.10       | 1 · Básico                                         | 2 · Adecuado                                                        | 3 · Avanzado                                                              | Código |
+| ------------------------------- | -------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------- | :----: |
+| Organización, ritmo e peche     | Expón a idea principal nunha orde clara.           | Enlaza exposición e demo. Pecha dentro do tempo.                    | Selecciona os detalles que explican o resultado clave e retómao no peche. |        |
+| Recursos visuais e informáticos | Usa un apoio informático lexible desde o tribunal. | Sinala o dato ou a pantalla que explica unha decisión ou resultado. | Usa o apoio para comprobar unha afirmación.                               |        |
+| Aclaracións e defensa           | Responde sobre o traballo realizado.               | Xustifica unha decisión cun exemplo e recoñece os seus límites.     | Ante un cambio, compara opcións e explica as consecuencias.               |        |
 
-**Observacións P2**　　 Defensa completa (exposición, demo e preguntas): ______ / 20 min máx.
+**Observacións P2**
+
+Presentación: ____ / 15 min. Preguntas: ____ min (5, ata 10).
 
 ---
 
@@ -41,24 +52,29 @@ Se non houbo ocasión de observar a fila, déixaa en branco e rexístrao para re
 
 ### Demo do alumno · 1 punto · Referencia complementaria: CA2.9, CA4.1–4.2
 
-| Que observar                                                    | 1 · Básico                                                | 2 · Adecuado                                                     | 3 · Avanzado                                                                          | Código |
-| --------------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------- | :----: |
-| **Versión e preparación**<br>¿Que versión está a funcionar?     | Identifica a etiqueta ou o commit e arranca a aplicación. | Mostra como preparar esa versión seguindo os pasos documentados. | Sinala unha condición da que depende o arranque e mostra como comproba que se cumpre. |        |
-| **Percorrido e resultado**<br>¿Que fixo a aplicación cos datos? | Executa unha operación principal con datos ficticios.     | Completa a tarefa e mostra onde quedou gardado o resultado.      | Reinicia sen borrar os datos e contrasta o que recupera co resultado esperado.        |        |
+| Que observar           | 1 · Básico                                            | 2 · Adecuado                                            | 3 · Avanzado                                                     | Código |
+| ---------------------- | ----------------------------------------------------- | ------------------------------------------------------- | ---------------------------------------------------------------- | :----: |
+| Versión e preparación  | Identifica etiqueta ou commit e arranca a aplicación. | Mostra a preparación da versión cos pasos documentados. | Comproba unha condición necesaria para o arranque.               |        |
+| Percorrido e resultado | Executa unha operación principal con datos ficticios. | Completa a tarefa e mostra onde se gardou o resultado.  | Reinicia sen borrar os datos e compara o recuperado co esperado. |        |
 
 ### Proba de usuario · 1 punto · Referencia complementaria: CA4.6
 
-Unha persoa do tribunal recibe un obxectivo, sen instrucións de manexo. As demais observan; cada membro puntúa por separado. Aclarar o obxectivo non conta como axuda.
+Unha persoa do tribunal recibe un obxectivo, sen instrucións de manexo. As
+demais observan. Cada membro puntúa por separado. Aclarar o obxectivo non
+conta como axuda de manexo.
 
-| Que observar                                                | 1 · Básico                             | 2 · Adecuado                                            | 3 · Avanzado                                                                         | Código |
-| ----------------------------------------------------------- | -------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------------------------------ | :----: |
-| **Autonomía na tarefa**<br>¿Canta guía precisa para facela? | Avanza con indicacións paso a paso.    | Completa a tarefa cunha indicación puntual.             | Atopa o percorrido e completa a tarefa sen axuda de manexo.                          |        |
-| **Comprensión do resultado**<br>¿Como sabe que ocorreu?     | Precisa que lle expliquen o resultado. | Recoñece na aplicación se a tarefa se completou ou non. | Sinala o dato, a mensaxe ou o cambio de estado que lle permite explicar que ocorreu. |        |
+| Que observar             | 1 · Básico                             | 2 · Adecuado                                  | 3 · Avanzado                                                        | Código |
+| ------------------------ | -------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------- | :----: |
+| Autonomía na tarefa      | Avanza con indicacións paso a paso.    | Completa a tarefa cunha indicación puntual.   | Atopa o percorrido e completa a tarefa sen axuda de manexo.         |        |
+| Comprensión do resultado | Precisa que lle expliquen o resultado. | Recoñece na aplicación se completou a tarefa. | Explica o resultado a partir dun dato, mensaxe ou cambio de estado. |        |
 
-**Observacións D1**　　 Tarefa probada, axuda prestada e resultado observado:
+**Observacións D1:** tarefa, axuda prestada e resultado.
 
 ---
 
 ---
 
-**Cálculo:** suma os códigos de cada bloque. **P1** = suma / 18 · **P2** = suma / 6 · **D1** = suma / 6. Non redondees os parciais.
+**Cálculo:** suma os códigos de cada indicador. **P1** = suma / 18.
+**P2** = suma / 6. **D1** = suma / 6. Cada metade de D1 tamén se calcula
+dividindo a súa suma por 6. Resolve as filas pendentes antes de pechar a nota.
+Non redondees os parciais.
